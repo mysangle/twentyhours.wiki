@@ -10,11 +10,11 @@
 * https://15721.courses.cs.cmu.edu/spring2020/
 * Youtube에 오픈되어 있는 강의 시청중
 
-* 1회
+* 1회 시청
   * [What Goes Around Comes Around](https://15721.courses.cs.cmu.edu/spring2020/papers/01-intro/whatgoesaround-stonebraker.pdf)
   * [What's New with NewSQL?](https://15721.courses.cs.cmu.edu/spring2020/papers/01-intro/pavlo-newsql-sigmodrec2016.pdf)
-* 2회 시청 예정
-  * Staring into the Abyss: An Evaluation of Concurrency Control with One Thousand Cores
+* 2회
+  * [Staring into the Abyss: An Evaluation of Concurrency Control with One Thousand Cores](https://15721.courses.cs.cmu.edu/spring2020/papers/02-inmemory/p209-yu.pdf)
 
 ### Database Internals
 

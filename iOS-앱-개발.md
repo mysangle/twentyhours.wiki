@@ -23,5 +23,5 @@
   * Dismissing a SwiftUI modal or detail view
 * Building asynchronous views
   * Handling loading states within SwiftUI views
-
+  * Making SwiftUI views refreshable
 

@@ -24,4 +24,6 @@
 * Building asynchronous views
   * Handling loading states within SwiftUI views
   * Making SwiftUI views refreshable
-
+  * Observing Combine publishers in SwiftUI views
+* View styling
+  * Encapsulating SwiftUI view styles

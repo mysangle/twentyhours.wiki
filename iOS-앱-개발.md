@@ -27,3 +27,4 @@
   * Observing Combine publishers in SwiftUI views
 * View styling
   * Encapsulating SwiftUI view styles
+  * When does the order of SwiftUI modifiers matter, and why?

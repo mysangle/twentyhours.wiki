@@ -10,7 +10,7 @@
 * https://15721.courses.cs.cmu.edu/spring2020/
 * Youtube에 오픈되어 있는 강의 시청중
 
-* 1회 시청
+* 1회
   * [What Goes Around Comes Around](https://15721.courses.cs.cmu.edu/spring2020/papers/01-intro/whatgoesaround-stonebraker.pdf)
   * [What's New with NewSQL?](https://15721.courses.cs.cmu.edu/spring2020/papers/01-intro/pavlo-newsql-sigmodrec2016.pdf)
 * 2회

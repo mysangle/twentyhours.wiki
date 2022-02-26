@@ -6,6 +6,10 @@
 * [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/index.html)
 * [Build Your Own Text Editor의 Rust 버전](https://www.philippflenker.com/hecto/)
 
+### 동영상
+
+* [Martin Kleppmann — CRDTs: The hard parts](https://www.youtube.com/watch?v=PMVBuMK_pJY)
+
 ### 프로젝트
 
 * [peritext](https://github.com/inkandswitch/peritext)

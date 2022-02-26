@@ -3,9 +3,9 @@
 * Operating Systems: Three Easy Pieces
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12
 * The Go Programming Language
-  * chapter 1, 2
+  * chapter 1,2
 * Effective TypeScript
-  * item 1,2,3, 4
+  * item 1,2,3,4,5
 * Deep javaScript: Theory and techniques
 * The Programmer's BRAIN
 * Engineering a Compiler

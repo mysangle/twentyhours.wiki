@@ -2,7 +2,7 @@
 
 ## 안드로이드 앱 개발
 
-* [Main](https://github.com/mysangle/twentyhours/wiki/android-dev)
+* [Main](https://github.com/mysangle/twentyhours/wiki/Android-dev)
 
 ## iOS 앱 개발
 
@@ -10,16 +10,16 @@
 
 ## Database
 
-* [Main](https://github.com/mysangle/twentyhours/wiki/database)
+* [Main](https://github.com/mysangle/twentyhours/wiki/Database)
 
 ## 관심
 
-* [Main](https://github.com/mysangle/twentyhours/wiki/interesting)
+* [Main](https://github.com/mysangle/twentyhours/wiki/Interesting)
 
 ## 책
 
-* [Main](https://github.com/mysangle/twentyhours/wiki/book)
+* [Main](https://github.com/mysangle/twentyhours/wiki/Book)
 
 ## 외국어
 
-* [Main](https://github.com/mysangle/twentyhours/wiki/language)
+* [Main](https://github.com/mysangle/twentyhours/wiki/Language)

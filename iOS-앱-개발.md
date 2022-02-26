@@ -28,3 +28,9 @@
 * View styling
   * Encapsulating SwiftUI view styles
   * When does the order of SwiftUI modifiers matter, and why?
+
+### Discover Combine
+* Basic
+  * Explore the basics of Combine
+* Combine + swiftUI
+  * Observing Combine publishers in SwiftUI views

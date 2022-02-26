@@ -9,6 +9,8 @@
 * Deep javaScript: Theory and techniques
 * The Programmer's BRAIN
 * Engineering a Compiler
+* The Rust Programming Language
+* The Rustonomicon
 
 ###
 

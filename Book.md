@@ -1,5 +1,8 @@
-### 
+### Reading
 
+* The Programmer's BRAIN
+* The Rust Programming Language
+* The Rustonomicon
 * Operating Systems: Three Easy Pieces
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14
 * The Go Programming Language
@@ -7,12 +10,10 @@
 * Effective TypeScript
   * item 1,2,3,4,5
 * Deep javaScript: Theory and techniques
-* The Programmer's BRAIN
-* Engineering a Compiler
-* The Rust Programming Language
-* The Rustonomicon
 
-###
+* Engineering a Compiler
+
+### More
 
 * A Retargetable C Compiler: Design and implementation
 * Paralleer and Concurrent Programming in Haskell

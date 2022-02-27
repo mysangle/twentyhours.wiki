@@ -16,6 +16,7 @@
 
 * A Retargetable C Compiler: Design and implementation
 * Paralleer and Concurrent Programming in Haskell
+* Crafting Interpreters
 * The Little Schemer
 * Software Design for Flexibility
 * Pattern Reecognition and Machine Learning(패턴 인식과 머신 러닝)

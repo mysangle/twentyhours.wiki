@@ -17,7 +17,9 @@
   * S. Harizopoulos, et al., OLTP Through the Looking Glass, and What We Found There, in SIGMOD, 2008
   * H. Garcia-Molina, et al., Main Memory Database Systems: An Overview, in IEEE Trans. on Knowl. and Data Eng., 1992
 
-### Database Internals
+### Book
 
-* 1,2,3,4,5,6,7,8,9,10,11,12
+* Database Internals: A Deep Dive into How Distributed Data Systems Work
+  * by Alex petrov
+  * 1,2,3,4,5,6,7,8,9,10,11,12
 

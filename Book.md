@@ -1,6 +1,7 @@
 ### Reading
 
 * The Programmer's BRAIN
+  * chapter 1
 * The Rust Programming Language
 * The Rustonomicon
 * Operating Systems: Three Easy Pieces

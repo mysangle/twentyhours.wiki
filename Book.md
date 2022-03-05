@@ -14,14 +14,13 @@
 * Effective TypeScript
   * item 1,2,3,4,5,6,7
 * Deep javaScript: Theory and techniques
-
 * Engineering a Compiler
+* Crafting Interpreters
 
 ### More
 
 * A Retargetable C Compiler: Design and implementation
-* Paralleer and Concurrent Programming in Haskell
-* Crafting Interpreters
+* Parallel and Concurrent Programming in Haskell
 * The Little Schemer
 * Software Design for Flexibility
 * Pattern Reecognition and Machine Learning(패턴 인식과 머신 러닝)

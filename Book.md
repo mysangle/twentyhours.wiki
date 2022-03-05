@@ -10,7 +10,7 @@
 * The Go Programming Language
   * chapter 1,2,3,4
 * Real World OCaml
-* The Zig programming lannguage
+* Zig Language Reference
 * Effective TypeScript
   * item 1,2,3,4,5,6,7
 * Deep javaScript: Theory and techniques

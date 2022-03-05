@@ -1,7 +1,7 @@
 ### Reading
 
 * The Programmer's BRAIN
-  * chapter 1,2
+  * chapter 1
 * The Rust Programming Language
   * chapter 1,2,3,4
 * The Rustonomicon

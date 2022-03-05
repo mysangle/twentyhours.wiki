@@ -1,13 +1,16 @@
 ### Reading
 
 * The Programmer's BRAIN
-  * chapter 1
+  * chapter 1,2
 * The Rust Programming Language
+  * chapter 1,2,3,4
 * The Rustonomicon
 * Operating Systems: Three Easy Pieces
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14
 * The Go Programming Language
-  * chapter 1,2
+  * chapter 1,2,3,4
+* Real World OCaml
+* The Zig programming lannguage
 * Effective TypeScript
   * item 1,2,3,4,5,6,7
 * Deep javaScript: Theory and techniques

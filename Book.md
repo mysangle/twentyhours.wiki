@@ -8,7 +8,7 @@
 * Operating Systems: Three Easy Pieces
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16
 * Learning Go
-  * chapter 1,2,3,4
+  * chapter 
 * Real World OCaml
 * Zig Language Reference
 * Effective TypeScript

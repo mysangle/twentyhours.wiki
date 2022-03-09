@@ -27,6 +27,7 @@
 * The Art of Software Testing
 * Pardigms of Artificial Intelligence Programming
 * Artificial Intelligence: A Modern Approach
+* A Data-Centric Introduction to Computing
 * Pattern Reecognition and Machine Learning(패턴 인식과 머신 러닝)
 * Concrete Mathematics(구체 수학)
 

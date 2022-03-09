@@ -12,7 +12,7 @@
 * Real World OCaml
 * Zig Language Reference
 * Effective TypeScript
-  * item 1,2,3,4,5,6,7
+  * item 1,2,3,4,5,6,7,8
 * Deep javaScript: Theory and techniques
 * Engineering a Compiler
   * chapter 1

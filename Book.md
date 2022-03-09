@@ -1,4 +1,4 @@
-### Reading
+### 읽는중인 책
 
 * The Programmer's BRAIN
   * chapter 1
@@ -7,7 +7,7 @@
 * The Rustonomicon
 * Operating Systems: Three Easy Pieces
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16
-* The Go Programming Language
+* Learning Go
   * chapter 1,2,3,4
 * Real World OCaml
 * Zig Language Reference
@@ -16,7 +16,7 @@
 * Engineering a Compiler
   * chapter 1
 
-### More
+### 읽을 책
 
 * A Retargetable C Compiler: Design and implementation
 * Parallel and Concurrent Programming in Haskell
@@ -29,3 +29,6 @@
 * Artificial Intelligence: A Modern Approach
 * Pattern Reecognition and Machine Learning(패턴 인식과 머신 러닝)
 * Concrete Mathematics(구체 수학)
+
+### 읽은 책
+

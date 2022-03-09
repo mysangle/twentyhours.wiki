@@ -13,7 +13,6 @@
 * Zig Language Reference
 * Effective TypeScript
   * item 1,2,3,4,5,6,7,8
-* Deep javaScript: Theory and techniques
 * Engineering a Compiler
   * chapter 1
 
@@ -21,6 +20,7 @@
 
 * A Retargetable C Compiler: Design and implementation
 * Parallel and Concurrent Programming in Haskell
+* Deep javaScript: Theory and techniques
 * The Little Schemer
 * Crafting Interpreters
 * Software Design for Flexibility

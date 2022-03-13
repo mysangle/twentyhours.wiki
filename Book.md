@@ -20,9 +20,8 @@
 
 * A Retargetable C Compiler: Design and implementation
 * Parallel and Concurrent Programming in Haskell
-* Deep javaScript: Theory and techniques
+* Deep JavaScript: Theory and Techniques
 * The Little Schemer
-* Crafting Interpreters
 * Software Design for Flexibility
 * The Art of Software Testing
 * Pardigms of Artificial Intelligence Programming
@@ -33,3 +32,4 @@
 
 ### 읽은 책
 
+* Crafting Interpreters

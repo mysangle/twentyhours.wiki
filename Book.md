@@ -16,7 +16,7 @@
 * Engineering a Compiler
   * chapter 1
 * Haskell Programming from First Principles
-  * chapter 1
+  * chapter 1,2,3
 
 ### 읽을 책
 
@@ -31,6 +31,9 @@
 * A Data-Centric Introduction to Computing
 * Pattern Reecognition and Machine Learning(패턴 인식과 머신 러닝)
 * Concrete Mathematics(구체 수학)
+* The Essence of Software
+* Software Abstractions
+* The Software Founddations series
 
 ### 읽은 책
 

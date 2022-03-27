@@ -32,6 +32,7 @@
 * The Essence of Software
 * Software Abstractions
 * The Software Founddations series
+* A Data-Centric Introduction to Computing
 
 ### 읽은 책
 

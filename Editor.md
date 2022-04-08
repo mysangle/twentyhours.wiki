@@ -16,3 +16,4 @@
 * [yorkie-rust-sdk](https://github.com/yorkie-team/yorkie-rust-sdk)
 * [helix](https://github.com/helix-editor/helix)
 * [lapce](https://github.com/lapce/lapce)
+* [zee](https://github.com/zee-editor/zee)

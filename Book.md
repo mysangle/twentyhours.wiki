@@ -6,15 +6,18 @@
 * Operating Systems: Three Easy Pieces
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17
 * Learning Go
-  * chapter 1,2
+  * chapter 1,2,3
 * Real World OCaml
 * Zig Language Reference
 * Effective TypeScript
-  * item 1,2,3,4,5,6,7,8
+  * item 1,2,3,4,5,6,7,8,9
 * Engineering a Compiler
   * chapter 1
 * Haskell Programming from First Principles
   * chapter 1,2,3
+* A Philosophy of Software Design
+  * chapter 1,2,3,4,5
+
 
 ### 읽을 책
 
@@ -31,8 +34,9 @@
 * Concrete Mathematics(구체 수학)
 * The Essence of Software
 * Software Abstractions
-* The Software Founddations series
+* The Software Foundations series
 * A Data-Centric Introduction to Computing
+* Purely Functional Data Structures
 
 ### 읽은 책
 

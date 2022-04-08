@@ -16,7 +16,7 @@
 * Haskell Programming from First Principles
   * chapter 1,2,3
 * A Philosophy of Software Design
-  * chapter 1,2,3,4,5
+  * chapter 1,2,3,4,5,6
 
 
 ### 읽을 책

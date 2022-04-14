@@ -9,6 +9,9 @@
 * CMU에서 2020년 봄에 연 Database 강의
 * https://15721.courses.cs.cmu.edu/spring2020/
 
+  * Course Introduction and History of Databases
+  * In-Memory Databases
+
 ### Book
 
 * Database Internals: A Deep Dive into How Distributed Data Systems Work

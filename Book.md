@@ -1,16 +1,16 @@
 ### 읽는중인 책
 
 * Rust for Rustaceans
-* Operating Systems: Three Easy Pieces
-  * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21
 * Learning Go
   * chapter 1,2,3
-* Effective TypeScript
-  * item 1,2,3,4,5,6,7,8,9,10,11
-* Engineering a Compiler
-  * chapter 1
 * Haskell Programming from First Principles
   * chapter 1,2,3,4
+* Effective TypeScript
+  * item 1,2,3,4,5,6,7,8,9,10,11
+* Operating Systems: Three Easy Pieces
+  * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21
+* Engineering a Compiler
+  * chapter 1
 * A Philosophy of Software Design
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13
 

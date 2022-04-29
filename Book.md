@@ -2,7 +2,7 @@
 
 * The Rust Programming Language
   * chapter 1,2,3,4
-* The Rustonomicon
+* Rust for Rustaceans
 * Operating Systems: Three Easy Pieces
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21
 * Learning Go
@@ -37,6 +37,15 @@
 * Purely Functional Data Structures
 * Real World OCaml
 * Zig Language Reference
+* The Art of WebAssembly
+* WebAssembly: The Definitive Guide: Safe, Fast, and Portable Code
+
+### Rust
+
+* The Rustonomicon[https://doc.rust-lang.org/nomicon/]
+* The Rust Unstable Book[https://doc.rust-lang.org/beta/unstable-book/]
+* Rust Design Patterns[https://rust-unofficial.github.io/patterns/]
+* Rust and WebAssmbly[https://rustwasm.github.io/docs/book/]
 
 ### 읽은 책
 

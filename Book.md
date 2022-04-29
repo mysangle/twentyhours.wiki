@@ -8,13 +8,13 @@
 * Learning Go
   * chapter 1,2,3
 * Effective TypeScript
-  * item 1,2,3,4,5,6,7,8,9
+  * item 1,2,3,4,5,6,7,8,9,10,11
 * Engineering a Compiler
   * chapter 1
 * Haskell Programming from First Principles
   * chapter 1,2,3,4
 * A Philosophy of Software Design
-  * chapter 1,2,3,4,5,6,7,8
+  * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13
 
 
 ### 읽을 책

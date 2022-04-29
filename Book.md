@@ -1,7 +1,5 @@
 ### 읽는중인 책
 
-* The Rust Programming Language
-  * chapter 1,2,3,4
 * Rust for Rustaceans
 * Operating Systems: Three Easy Pieces
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21
@@ -15,7 +13,6 @@
   * chapter 1,2,3,4
 * A Philosophy of Software Design
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13
-
 
 ### 읽을 책
 
@@ -42,6 +39,7 @@
 
 ### Rust
 
+* The Rust Programming Laanguage[https://doc.rust-lang.org/book/]
 * The Rustonomicon[https://doc.rust-lang.org/nomicon/]
 * The Rust Unstable Book[https://doc.rust-lang.org/beta/unstable-book/]
 * Rust Design Patterns[https://rust-unofficial.github.io/patterns/]

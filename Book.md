@@ -2,13 +2,15 @@
 
 * Rust for Rustaceans
 * Learning Go
-  * chapter 1,2,3,4
+  * chapter 1,2,3,4,5
 * Haskell Programming from First Principles
   * chapter 1,2,3,4
 * Effective TypeScript
   * item 1,2,3,4,5,6,7,8,9,10,11
 * Operating Systems: Three Easy Pieces
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21
+* Purely Functional Data Structures
+  * chapter 1,2
 * Engineering a Compiler
   * chapter 1
 
@@ -29,7 +31,7 @@
 * Software Abstractions
 * The Software Foundations series
 * A Data-Centric Introduction to Computing
-* Purely Functional Data Structures
+
 * Real World OCaml
 * Zig Language Reference
 * The Art of WebAssembly

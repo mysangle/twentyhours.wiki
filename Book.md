@@ -3,7 +3,7 @@
 * Rust for Rustaceans
   * chapter 1,2
 * Learning Go
-  * chapter 1,2,3,4,5,6,7
+  * chapter 1,2,3,4,5,6,7,8
 * Haskell Programming from First Principles
   * chapter 1,2,3,4
 * Effective TypeScript
@@ -50,3 +50,4 @@
 
 * Crafting Interpreters
 * A Philosophy of Software Design
+* 프로그래밍 언어 속 타입(가제)[https://blog.hjaem.info/2]

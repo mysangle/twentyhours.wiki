@@ -40,14 +40,14 @@
 
 ### Rust
 
-* The Rust Programming Laanguage[https://doc.rust-lang.org/book/]
-* The Rustonomicon[https://doc.rust-lang.org/nomicon/]
-* The Rust Unstable Book[https://doc.rust-lang.org/beta/unstable-book/]
-* Rust Design Patterns[https://rust-unofficial.github.io/patterns/]
-* Rust and WebAssmbly[https://rustwasm.github.io/docs/book/]
+* [The Rust Programming Laanguage](https://doc.rust-lang.org/book/)
+* [The Rustonomicon](https://doc.rust-lang.org/nomicon/)
+* [The Rust Unstable Book](https://doc.rust-lang.org/beta/unstable-book/)
+* [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
+* [Rust and WebAssmbly](https://rustwasm.github.io/docs/book/)
 
 ### 읽은 책
 
 * Crafting Interpreters
 * A Philosophy of Software Design
-* 프로그래밍 언어 속 타입(가제)[https://blog.hjaem.info/2]
+* [프로그래밍 언어 속 타입(가제)](https://blog.hjaem.info/2)

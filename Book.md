@@ -1,7 +1,7 @@
 ### 읽는중인 책
 
 * Rust for Rustaceans
-  * chapter 1,2
+  * chapter 1,2,3
 * Learning Go
   * chapter 1,2,3,4,5,6,7,8
 * Haskell Programming from First Principles

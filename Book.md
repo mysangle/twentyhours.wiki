@@ -5,7 +5,7 @@
 * Learning Go
   * chapter 1,2,3,4,5,6,7,8
 * Haskell Programming from First Principles
-  * chapter 1,2,3,4
+  * chapter 1,2,3,4,5
 * Effective TypeScript
   * item 1,2,3,4,5,6,7,8,9,10,11
 * Operating Systems: Three Easy Pieces

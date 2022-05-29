@@ -8,13 +8,13 @@
 
 * [Main](https://github.com/mysangle/twentyhours/wiki/iOS-dev)
 
+## Editor
+
+* [Main](https://github.com/mysangle/twentyhours/wiki/Editor)
+
 ## Database
 
 * [Main](https://github.com/mysangle/twentyhours/wiki/Database)
-
-## 관심
-
-* [Main](https://github.com/mysangle/twentyhours/wiki/Interesting)
 
 ## 책
 
@@ -23,3 +23,7 @@
 ## 외국어
 
 * [Main](https://github.com/mysangle/twentyhours/wiki/Language)
+
+## 관심
+
+* [Main](https://github.com/mysangle/twentyhours/wiki/Interesting)

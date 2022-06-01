@@ -32,7 +32,7 @@
 * Software Abstractions
 * The Software Foundations series
 * A Data-Centric Introduction to Computing
-
+* Introduction to Static Analysis: An Abstract Interpretation Perspective
 * Real World OCaml
 * Zig Language Reference
 * The Art of WebAssembly

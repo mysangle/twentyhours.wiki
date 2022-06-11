@@ -5,7 +5,6 @@
 
 ### DroidKaigi 2021 official app
 
-* Jetpack Compose 공부를 위해 소스 분석
 * https://github.com/DroidKaigi/conference-app-2021
 
 ### Square Workflow

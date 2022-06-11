@@ -3,7 +3,7 @@
 * Rust for Rustaceans
   * chapter 1,2,3,4
 * Learning Go
-  * chapter 1,2,3,4,5,6,7,8,9
+  * chapter 1,2,3,4,5,6,7,8,9,10
 * Haskell In Depth
   * chapter 1
 * Effective TypeScript

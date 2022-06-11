@@ -4,8 +4,8 @@
   * chapter 1,2,3,4
 * Learning Go
   * chapter 1,2,3,4,5,6,7,8,9
-* Haskell Programming from First Principles
-  * chapter 1,2,3,4,5
+* Haskell In Depth
+  * chapter 1
 * Effective TypeScript
   * item 1,2,3,4,5,6,7,8,9,10,11
 * Operating Systems: Three Easy Pieces

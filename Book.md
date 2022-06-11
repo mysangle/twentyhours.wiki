@@ -31,6 +31,8 @@
 * The Essence of Software
 * Software Abstractions
 * The Software Foundations series
+* Concurrency in Go
+* Haskell Programming from First Principles
 * A Data-Centric Introduction to Computing
 * Introduction to Static Analysis: An Abstract Interpretation Perspective
 * Real World OCaml

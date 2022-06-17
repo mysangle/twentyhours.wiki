@@ -14,6 +14,8 @@
   * chapter 1,2
 * Engineering a Compiler
   * chapter 1
+* Software Abstractions
+  * Chapter 1
 
 ### 읽을 책
 
@@ -29,7 +31,6 @@
 * Pattern Reecognition and Machine Learning(패턴 인식과 머신 러닝)
 * Concrete Mathematics(구체 수학)
 * The Essence of Software
-* Software Abstractions
 * The Software Foundations series
 * Concurrency in Go
 * Haskell Programming from First Principles

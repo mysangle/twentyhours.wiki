@@ -15,7 +15,7 @@
 * Engineering a Compiler
   * chapter 1
 * Software Abstractions
-  * Chapter 1
+  * chapter 1
 
 ### 읽을 책
 

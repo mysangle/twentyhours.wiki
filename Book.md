@@ -9,7 +9,7 @@
 * Effective TypeScript
   * item 1,2,3,4,5,6,7,8,9,10,11
 * Operating Systems: Three Easy Pieces
-  * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25)
+  * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25,26,27)
 * Purely Functional Data Structures
   * chapter 1,2
 * Engineering a Compiler

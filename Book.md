@@ -1,9 +1,9 @@
 ### 읽는중인 책
 
 * Rust for Rustaceans
-  * chapter 1,2,3,4
+  * chapter 1,2,3,4,5
 * Learning Go
-  * chapter 1,2,3,4,5,6,7,8,9,10
+  * chapter 1,2,3,4,5,6,7,8,9,10,11,12
 * Haskell In Depth
   * chapter 1
 * Effective TypeScript

@@ -52,7 +52,7 @@
 
 ### 읽은 책
 
-* Crafting Interpreters
+* [Crafting Interpreters](http://www.craftinginterpreters.com/)
 * A Philosophy of Software Design
 * [프로그래밍 언어 속 타입(가제)](https://blog.hjaem.info/2)
 * Learning Go

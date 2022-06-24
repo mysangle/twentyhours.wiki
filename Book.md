@@ -36,6 +36,7 @@
 * Introduction to Static Analysis: An Abstract Interpretation Perspective
 * Real World OCaml
 * Zig Language Reference
+* Structure and Interpretation of Computer Programs
 * The Art of WebAssembly
 * WebAssembly: The Definitive Guide: Safe, Fast, and Portable Code
 

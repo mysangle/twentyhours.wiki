@@ -39,6 +39,8 @@
 * Structure and Interpretation of Computer Programs
 * The Art of WebAssembly
 * WebAssembly: The Definitive Guide: Safe, Fast, and Portable Code
+* Database Design and Implementation
+* 디버깅을 통해 배우는 리눅스 커널의 구조와 원리
 
 ### Rust
 

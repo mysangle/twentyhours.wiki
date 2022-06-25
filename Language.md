@@ -14,5 +14,8 @@
 
 * [버전업! The 바른 프랑스어](https://www.gseek.kr/member/rl/courseInfo/onCourseCsInfo.do?menuId=UA00&menuStep=4&pMenuId=OTOP&courseSeq=3722&courseCsSeq=1&courseCateCode=A490&eduTypeCode=&stuSeq=)
 * 듀오링고 프랑스어
-  * Unit 1 완료
-  * Unit 2 진행중
+
+### 스페인어
+
+### 독일어
+

@@ -7,4 +7,4 @@
 * [책](https://github.com/mysangle/twentyhours/wiki/Book)
 * [외국어](https://github.com/mysangle/twentyhours/wiki/Language)
 * [관심](https://github.com/mysangle/twentyhours/wiki/Interesting)
-* [링크](https://github.com/mysangle/twentyhours/wiki/useful-links)
+* [Links](https://github.com/mysangle/twentyhours/wiki/useful-links)

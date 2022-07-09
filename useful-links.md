@@ -2,3 +2,4 @@
 
 * [Coroutines codegen](https://github.com/JetBrains/kotlin/blob/f91688d1a338d54649bfde1fe1e71b8a5108e91b/compiler/backend/src/org/jetbrains/kotlin/codegen/coroutines/coroutines-codegen.md)
 * [후속문(Continuation) : 제1부. 개념과 call/cc](http://guruma.github.io/posts/2018-11-18-Continuation-Concept/)
+* [Pin and suffering](https://fasterthanli.me/articles/pin-and-suffering)

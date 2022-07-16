@@ -4,12 +4,14 @@
   * chapter 1,2,3,4,5
 * Haskell In Depth
   * chapter 1
-* Effective TypeScript
-  * item 1,2,3,4,5,6,7,8,9,10,11
+* Concurrency in Go
+  * chapter 1
 * Operating Systems: Three Easy Pieces
   * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25 ~ 34), Persistence(35)
 * Purely Functional Data Structures
   * chapter 1,2
+* Effective TypeScript
+  * item 1,2,3,4,5,6,7,8,9,10,11
 * Engineering a Compiler
   * chapter 1
 * Software Abstractions
@@ -30,7 +32,6 @@
 * Concrete Mathematics(구체 수학)
 * The Essence of Software
 * The Software Foundations series
-* Concurrency in Go
 * Haskell Programming from First Principles
 * A Data-Centric Introduction to Computing
 * Introduction to Static Analysis: An Abstract Interpretation Perspective

@@ -41,6 +41,7 @@
 * WebAssembly: The Definitive Guide: Safe, Fast, and Portable Code
 * Database Design and Implementation
 * Concepts, Techniques, and Models of Computer Programming
+* [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
 * 디버깅을 통해 배우는 리눅스 커널의 구조와 원리
 
 ### Rust

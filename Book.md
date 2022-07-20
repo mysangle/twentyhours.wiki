@@ -50,6 +50,7 @@
 * [The Rust Programming Laanguage](https://doc.rust-lang.org/book/)
 * [The Rustonomicon](https://doc.rust-lang.org/nomicon/)
 * [The Rust Unstable Book](https://doc.rust-lang.org/beta/unstable-book/)
+* [The Rust Performance Book](https://nnethercote.github.io/perf-book/introduction.html)
 * [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
 * [Rust and WebAssmbly](https://rustwasm.github.io/docs/book/)
 

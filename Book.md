@@ -47,7 +47,7 @@
 
 ### Rust
 
-* [The Rust Programming Laanguage](https://doc.rust-lang.org/book/)
+* [The Rust Programming Language](https://doc.rust-lang.org/book/)
 * [The Rustonomicon](https://doc.rust-lang.org/nomicon/)
 * [The Rust Unstable Book](https://doc.rust-lang.org/beta/unstable-book/)
 * [The Rust Performance Book](https://nnethercote.github.io/perf-book/introduction.html)

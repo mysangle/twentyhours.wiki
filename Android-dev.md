@@ -16,5 +16,6 @@
 
 * [Android Touch System — Part 1: Touch Functions and the View Hierarchy](https://proandroiddev.com/android-touch-system-part-1-touch-functions-and-the-view-hierarchy-1f6526e55d78)
 * [Jetpack Compose under the hood: Touch Events](https://proandroiddev.com/jetpack-compose-under-the-hood-touch-events-c237ce1ff755)
+* [Introducing LookaheadLayout](https://effectiveandroid.substack.com/p/introducing-lookaheadlayout)
 * [Rx to Coroutines Concepts](https://code.cash.app/rx-to-coroutines-concepts)
 * [Kotlin Coroutines Flow in a nutshell](https://proandroiddev.com/kotlin-coroutines-flow-in-a-nutshell-90399fc9aed7)

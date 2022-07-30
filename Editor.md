@@ -1,4 +1,4 @@
-### 문서
+### CRDT
 
 * [CRDT.tech](https://crdt.tech/)
 * [A CRDT for Rich-Text Collaboration](https://www.inkandswitch.com/peritext/)
@@ -6,12 +6,15 @@
 * [An introduction to state-based CRDTs](https://bartoszsypytkowski.com/the-state-of-a-state-based-crdts/)
 * [5000x faster CRDTs: An Adventure in Optimization](https://josephg.com/blog/crdts-go-brrr/)
 * [Deep dive into Yrs architecture](https://bartoszsypytkowski.com/yrs-architecture/)
+* [Martin Kleppmann — CRDTs: The hard parts](https://www.youtube.com/watch?v=PMVBuMK_pJY)
 * [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/index.html)
 * [Build Your Own Text Editor의 Rust 버전](https://www.philippflenker.com/hecto/)
 
-### 동영상
+### Yjs
 
-* [Martin Kleppmann — CRDTs: The hard parts](https://www.youtube.com/watch?v=PMVBuMK_pJY)
+* [Yjs Internals](https://github.com/yjs/yjs/blob/main/INTERNALS.md)
+* [Are CRDTs suitable for shared editing?](https://blog.kevinjahns.de/are-crdts-suitable-for-shared-editing/)
+* [How Yjs works from the inside out](https://www.youtube.com/watch?v=0l5XgnQ6rB4)
 
 ### 프로젝트
 

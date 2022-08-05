@@ -21,3 +21,5 @@
 * [Introducing LookaheadLayout](https://effectiveandroid.substack.com/p/introducing-lookaheadlayout)
 * [Rx to Coroutines Concepts - part 1 of 5](https://code.cash.app/rx-to-coroutines-concepts)
 * [Kotlin Coroutines Flow in a nutshell](https://proandroiddev.com/kotlin-coroutines-flow-in-a-nutshell-90399fc9aed7)
+* [Getting Started with Android Canvas Drawing](https://medium.com/over-engineering/getting-started-with-drawing-on-the-android-canvas-621cf512f4c7)
+* [Coroutines Codegen](https://github.com/JetBrains/kotlin/blob/f91688d1a338d54649bfde1fe1e71b8a5108e91b/compiler/backend/src/org/jetbrains/kotlin/codegen/coroutines/coroutines-codegen.md)

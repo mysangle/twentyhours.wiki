@@ -24,3 +24,4 @@
 * [Getting Started with Android Canvas Drawing](https://medium.com/over-engineering/getting-started-with-drawing-on-the-android-canvas-621cf512f4c7)
 * [Coroutines Codegen](https://github.com/JetBrains/kotlin/blob/f91688d1a338d54649bfde1fe1e71b8a5108e91b/compiler/backend/src/org/jetbrains/kotlin/codegen/coroutines/coroutines-codegen.md)
 * [The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)
+* [The Android Lifecycle cheat sheet - Part 1 of 4](https://medium.com/androiddevelopers/the-android-lifecycle-cheat-sheet-part-i-single-activities-e49fd3d202ab)

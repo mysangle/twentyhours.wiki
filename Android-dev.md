@@ -3,6 +3,11 @@
 * 구글이 제공하는 Jetpack Compose codelabs and videos
 * https://developer.android.com/courses/pathways/compose
 
+### Now in Android App
+
+* a fully functional Android app built entirely with Kotlin and Jetpack Compose
+* https://github.com/android/nowinandroid
+
 ### DroidKaigi 2021 official app
 
 * https://github.com/DroidKaigi/conference-app-2021

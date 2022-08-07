@@ -1,7 +1,7 @@
 ### 읽는중인 책
 
 * Rust for Rustaceans
-  * chapter 1,2,3,4,5
+  * chapter 1,2,3,4,5,6
 * Haskell In Depth
   * chapter 1
 * Concurrency in Go

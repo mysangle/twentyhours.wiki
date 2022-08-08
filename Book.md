@@ -19,6 +19,7 @@
 
 ### 읽을 책
 
+* Computer Systems: A Programmer's Perspective
 * A Retargetable C Compiler: Design and implementation
 * Parallel and Concurrent Programming in Haskell
 * Deep JavaScript: Theory and Techniques

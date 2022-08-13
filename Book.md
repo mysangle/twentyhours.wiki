@@ -4,8 +4,6 @@
   * chapter 1,2,3,4,5,6
 * Haskell In Depth
   * chapter 1
-* Concurrency in Go
-  * chapter 1,2
 * Operating Systems: Three Easy Pieces
   * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25 ~ 34), Persistence(35)
 * Purely Functional Data Structures
@@ -61,3 +59,4 @@
 * A Philosophy of Software Design
 * [프로그래밍 언어 속 타입(가제)](https://blog.hjaem.info/2)
 * Learning Go
+* Concurrency in Go

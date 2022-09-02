@@ -31,3 +31,4 @@
 * [The Life Cycle of a View in Android](https://proandroiddev.com/the-life-cycle-of-a-view-in-android-6a2c4665b95e)
 * [The Android Lifecycle cheat sheet - Part 1 of 4](https://medium.com/androiddevelopers/the-android-lifecycle-cheat-sheet-part-i-single-activities-e49fd3d202ab)
 * [MVI with state-machine. Basics. Part 1 of 3](https://proandroiddev.com/mvi-architecture-with-a-state-machine-basics-721c5ebed893)
+* [State production with unidirectional data flow and Kotlin Flows](https://tunjid.github.io/Mutator/)

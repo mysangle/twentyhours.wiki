@@ -1,8 +1,10 @@
 ### 읽는중인 책
 
+* Metal by Tutorials
+  * chapter 1,2,3
 * Rust for Rustaceans
   * chapter 1,2,3,4,5,6
-* Haskell In Depth
+* High Performance MySQL
   * chapter 1
 * Operating Systems: Three Easy Pieces
   * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25 ~ 34), Persistence(35)
@@ -36,6 +38,7 @@
 * Introduction to Static Analysis: An Abstract Interpretation Perspective
 * Real World OCaml
 * Zig Language Reference
+* Programming Rust: Fast, Safe Systems Development
 * Structure and Interpretation of Computer Programs
 * The Art of WebAssembly
 * WebAssembly: The Definitive Guide: Safe, Fast, and Portable Code

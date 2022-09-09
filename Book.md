@@ -38,7 +38,6 @@
 * Introduction to Static Analysis: An Abstract Interpretation Perspective
 * Real World OCaml
 * Zig Language Reference
-* Programming Rust: Fast, Safe Systems Development
 * Structure and Interpretation of Computer Programs
 * The Art of WebAssembly
 * WebAssembly: The Definitive Guide: Safe, Fast, and Portable Code
@@ -49,6 +48,7 @@
 
 ### Rust
 
+* Programming Rust: Fast, Safe Systems Development
 * [The Rust Programming Language](https://doc.rust-lang.org/book/)
 * [The Rustonomicon](https://doc.rust-lang.org/nomicon/)
 * [The Rust Unstable Book](https://doc.rust-lang.org/beta/unstable-book/)

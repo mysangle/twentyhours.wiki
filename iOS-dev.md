@@ -28,5 +28,6 @@
 ### 관련 자료
 
 * [Swift Type Eraser Wrapper 패턴 이해하기](https://blog.burt.pe.kr/posts/skyfe79-blog.contents-1118038013-post-44/?fbclid=IwAR3yoXWAnhjeO_i6_rrWby-FwHvldFrlMrqePCnILo-Rl-AcUauw3CitKuA)
+* [What's the "any" keyword? Understanding Type Erasure in Swift](https://swiftrocks.com/whats-any-understanding-type-erasure-in-swift)
 * [Alexis Gallagher - Protocols with Associated Types](https://www.youtube.com/watch?v=XWoNjiSPqI8) - Youtube
 

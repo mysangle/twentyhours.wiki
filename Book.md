@@ -18,6 +18,8 @@
   * chapter 1
 * Software Abstractions
   * chapter 1
+* Database Internals: A Deep Dive into How Distributed Data Systems Work
+  * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13
 
 ### 읽을 책
 

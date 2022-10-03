@@ -1,13 +1,13 @@
 ### 읽는중인 책
 
 * Metal by tutorial
-  * chapter 1,2,3,4,5
-* Programming Rust: Fast, Safe Systems Development
-  * chapter 1,2
-* Rust for Rustaceans
   * chapter 1,2,3,4,5,6
 * High Performance MySQL
-  * chapter 1,2,3,4,5
+  * chapter 1,2,3,4,5,6
+* Programming Rust: Fast, Safe Systems Development
+  * chapter 1,2,3
+* Rust for Rustaceans
+  * chapter 1,2,3,4,5,6
 * Operating Systems: Three Easy Pieces
   * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25 ~ 34), Persistence(35)
 * Purely Functional Data Structures

@@ -31,3 +31,4 @@
 * [What's the "any" keyword? Understanding Type Erasure in Swift](https://swiftrocks.com/whats-any-understanding-type-erasure-in-swift)
 * [Alexis Gallagher - Protocols with Associated Types](https://www.youtube.com/watch?v=XWoNjiSPqI8) - Youtube
 * [The SwiftUI Layout Protocol – Part 1 of 2](https://swiftui-lab.com/layout-protocol-part-1/)
+* [Thirty Days of Metal - Part 1 of 30](https://medium.com/@warrenm/thirty-days-of-metal-day-1-devices-e371729d05ca)

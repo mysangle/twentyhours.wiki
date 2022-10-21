@@ -37,8 +37,6 @@
 * Concrete Mathematics(구체 수학)
 * The Essence of Software
 * The Software Foundations series
-* Haskell Programming from First Principles
-* A Data-Centric Introduction to Computing
 * Introduction to Static Analysis: An Abstract Interpretation Perspective
 * Real World OCaml
 * Zig Language Reference

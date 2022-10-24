@@ -3,7 +3,7 @@
 * Metal by tutorial
   * chapter 1,2,3,4,5,6,7
 * High Performance MySQL
-  * chapter 1,2,3,4,5,6
+  * chapter 1,2,3,4,5,6,7,8
 * Programming Rust: Fast, Safe Systems Development
   * chapter 1,2,3
 * Rust for Rustaceans

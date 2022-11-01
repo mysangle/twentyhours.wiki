@@ -4,4 +4,4 @@
 * [후속문(Continuation) : 제1부. 개념과 call/cc](http://guruma.github.io/posts/2018-11-18-Continuation-Concept/)
 * [Pin and suffering](https://fasterthanli.me/articles/pin-and-suffering)
 * [SNU OS 수업 노트 필기](https://github.com/simnalamburt/snucse/blob/main/Operating%20Systems/note.md)
-* [Logic matters](https://www.logicmatters.net/categories/)
+* [Logic Matters](https://www.logicmatters.net/categories/)

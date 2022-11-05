@@ -23,6 +23,7 @@
 
 ### 읽을 책
 
+* 컴퓨터 구조-정량적접근방식(Computer Architecture: A Quantitative Approach)
 * Computer Systems: A Programmer's Perspective
 * A Retargetable C Compiler: Design and implementation
 * Parallel and Concurrent Programming in Haskell

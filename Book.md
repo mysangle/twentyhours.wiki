@@ -26,7 +26,6 @@
 * Computer Systems: A Programmer's Perspective
 * A Retargetable C Compiler: Design and implementation
 * Parallel and Concurrent Programming in Haskell
-* Deep JavaScript: Theory and Techniques
 * The Little Schemer
 * Software Design for Flexibility
 * The Art of Software Testing
@@ -38,8 +37,6 @@
 * The Essence of Software
 * The Software Foundations series
 * Introduction to Static Analysis: An Abstract Interpretation Perspective
-* Real World OCaml
-* Zig Language Reference
 * Structure and Interpretation of Computer Programs
 * The Art of WebAssembly
 * WebAssembly: The Definitive Guide: Safe, Fast, and Portable Code
@@ -51,9 +48,22 @@
 * The Art of Computer Programming
 * 밑바닥부터 만드는 컴퓨팅 시스템(불 논리부터 컴퓨터 아키텍처, 운영체제까지)
 
+### 언어 관련 읽을 책
+
+* Real World OCaml
+* Zig Language Reference
+* Deep JavaScript: Theory and Techniques
+* Programming Rust: Fast, Safe Systems Development
+* Rust for Rustaceans
+
+### PL 관련 읽을 책
+
+* 프로그래밍 언어 만들기
+* CPython 파헤치기
+* Engineering a Compiler
+
 ### Rust
 
-* Programming Rust: Fast, Safe Systems Development
 * [The Rust Programming Language](https://doc.rust-lang.org/book/)
 * [The Rustonomicon](https://doc.rust-lang.org/nomicon/)
 * [The Rust Unstable Book](https://doc.rust-lang.org/beta/unstable-book/)

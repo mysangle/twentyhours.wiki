@@ -48,6 +48,7 @@
 * The Art of Multiprocessor Programming
 * The Art of Computer Programming
 * 밑바닥부터 만드는 컴퓨팅 시스템(불 논리부터 컴퓨터 아키텍처, 운영체제까지)
+* The Architecture of Open Source Applications
 
 ### 언어 관련 읽을 책
 

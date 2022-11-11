@@ -33,3 +33,4 @@
 * [MVI with state-machine. Basics. Part 1 of 3](https://proandroiddev.com/mvi-architecture-with-a-state-machine-basics-721c5ebed893)
 * [State production with unidirectional data flow and Kotlin Flows](https://tunjid.github.io/Mutator/)
 * [Design of Kotlin Coroutines](https://proandroiddev.com/design-of-kotlin-coroutines-879bd35e0f34)
+* [코틀린 코루틴 완벽 가이드](https://www.bsidesoft.com/8656)

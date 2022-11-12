@@ -16,8 +16,6 @@
   * item 1,2,3,4,5,6,7,8,9,10,11
 * Engineering a Compiler
   * chapter 1
-* Software Abstractions
-  * chapter 1
 * [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
   * Part 1,2,3
 * Database Internals: A Deep Dive into How Distributed Data Systems Work

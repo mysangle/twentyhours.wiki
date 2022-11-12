@@ -18,6 +18,8 @@
   * chapter 1
 * Software Abstractions
   * chapter 1
+* [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
+  * Part 1,2,3
 * Database Internals: A Deep Dive into How Distributed Data Systems Work
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13
 
@@ -43,7 +45,6 @@
 * WebAssembly: The Definitive Guide: Safe, Fast, and Portable Code
 * Database Design and Implementation
 * Concepts, Techniques, and Models of Computer Programming
-* [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
 * 디버깅을 통해 배우는 리눅스 커널의 구조와 원리
 * The Art of Multiprocessor Programming
 * The Art of Computer Programming

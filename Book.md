@@ -49,6 +49,7 @@
 * 밑바닥부터 만드는 컴퓨팅 시스템(불 논리부터 컴퓨터 아키텍처, 운영체제까지)
 * The Architecture of Open Source Applications
 * The Garbage Collection Handbook: The Art of Automatic Memory Management
+* Java 언어로 배우는 디자인 패턴 입문 멀티 쓰레드 편
 
 ### 언어 관련 읽을 책
 

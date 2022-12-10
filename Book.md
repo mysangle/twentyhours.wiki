@@ -25,7 +25,6 @@
 
 * 컴퓨터 구조-정량적접근방식(Computer Architecture: A Quantitative Approach)
 * Computer Systems: A Programmer's Perspective
-* A Retargetable C Compiler: Design and implementation
 * Parallel and Concurrent Programming in Haskell
 * The Little Schemer
 * Software Design for Flexibility
@@ -36,7 +35,6 @@
 * Pattern Reecognition and Machine Learning(패턴 인식과 머신 러닝)
 * Concrete Mathematics(구체 수학)
 * The Essence of Software
-* The Software Foundations series
 * Introduction to Static Analysis: An Abstract Interpretation Perspective
 * Structure and Interpretation of Computer Programs
 * The Art of WebAssembly
@@ -65,6 +63,9 @@
 * 프로그래밍 언어 만들기
 * CPython 파헤치기
 * Engineering a Compiler
+* A Retargetable C Compiler: Design and implementation
+* Types And Programming Languages
+* The Software Foundations series
 
 ### Rust
 

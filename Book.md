@@ -48,7 +48,7 @@
 * The Architecture of Open Source Applications
 * The Garbage Collection Handbook: The Art of Automatic Memory Management
 * Java 언어로 배우는 디자인 패턴 입문 멀티 쓰레드 편
-* Programming Languages: Application and Interpretation
+* [Programming Languages: Application and Interpretation](https://www.plai.org/)
 
 ### 언어 관련 읽을 책
 
@@ -65,7 +65,7 @@
 * Engineering a Compiler
 * A Retargetable C Compiler: Design and implementation
 * Types And Programming Languages
-* The Software Foundations series
+* [The Software Foundations series](https://softwarefoundations.cis.upenn.edu/)
 
 ### Rust
 

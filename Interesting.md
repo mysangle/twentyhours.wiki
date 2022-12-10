@@ -4,10 +4,15 @@
 * axum is a web application framework that focuses on ergonomics and modularity.
 * https://github.com/tokio-rs/axum
 
-### swift-nio
+### Yorkie
 
-* Event-driven network application framework for high performance protocol servers & clients, non-blocking.
-* https://github.com/apple/swift-nio
+* Yorkie is an open source document store for building collaborative editing applications.
+* https://github.com/yorkie-team
+
+### Helix
+
+* A post-modern modal text editor.
+* https://github.com/helix-editor/helix
 
 ### libp2p
 

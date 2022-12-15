@@ -49,11 +49,12 @@
 * The Garbage Collection Handbook: The Art of Automatic Memory Management
 * Java 언어로 배우는 디자인 패턴 입문 멀티 쓰레드 편
 * [Programming Languages: Application and Interpretation](https://www.plai.org/)
+* Rust Atomics and Locks
 
 ### 언어 관련 읽을 책
 
-* Real World OCaml
-* Zig Language Reference
+* [Real World OCaml](https://dev.realworldocaml.org/)
+* [Zig Language Reference](https://ziglang.org/documentation/master/)
 * Deep JavaScript: Theory and Techniques
 * Programming Rust: Fast, Safe Systems Development
 * Rust for Rustaceans

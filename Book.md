@@ -10,8 +10,6 @@
   * chapter 1,2,3,4,5,6
 * Operating Systems: Three Easy Pieces
   * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25 ~ 34), Persistence(35)
-* Purely Functional Data Structures
-  * chapter 1,2
 * Effective TypeScript
   * item 1,2,3,4,5,6,7,8,9,10,11
 * Engineering a Compiler
@@ -35,6 +33,7 @@
 * Pattern Reecognition and Machine Learning(패턴 인식과 머신 러닝)
 * Concrete Mathematics(구체 수학)
 * The Essence of Software
+* Purely Functional Data Structures
 * Introduction to Static Analysis: An Abstract Interpretation Perspective
 * Structure and Interpretation of Computer Programs
 * The Art of WebAssembly

@@ -5,7 +5,7 @@
 * High Performance MySQL
   * chapter 1,2,3,4,5,6,7,8
 * Programming Rust: Fast, Safe Systems Development
-  * chapter 1,2,3,4,5,6,7
+  * chapter 1,2,3,4,5,6,7,8
 * Rust for Rustaceans
   * chapter 1,2,3,4,5,6
 * Operating Systems: Three Easy Pieces

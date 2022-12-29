@@ -49,6 +49,7 @@
 * Java 언어로 배우는 디자인 패턴 입문 멀티 쓰레드 편
 * [Programming Languages: Application and Interpretation](https://www.plai.org/)
 * Rust Atomics and Locks
+* [Software Architecture: The Hard Parts](https://www.oreilly.com/library/view/software-architecture-the/9781492086888/)
 
 ### 언어 관련 읽을 책
 

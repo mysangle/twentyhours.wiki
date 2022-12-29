@@ -3,7 +3,7 @@
 * Metal by tutorial
   * chapter 1,2,3,4,5,6,7,8,9
 * Programming Rust: Fast, Safe Systems Development
-  * chapter 1,2,3,4,5,6,7,8
+  * chapter 1,2,3,4,5,6,7,8,9
 * Rust for Rustaceans
   * chapter 1,2,3,4,5,6
 * Operating Systems: Three Easy Pieces

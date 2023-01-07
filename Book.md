@@ -6,7 +6,7 @@
   * chapter 1,2,3,4,5,6,7,8,9,10
 * Rust for Rustaceans
   * chapter 1,2,3,4,5,6
-* Operating Systems: Three Easy Pieces
+* [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/)
   * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25 ~ 34), Persistence(35)
 * Effective TypeScript
   * item 1,2,3,4,5,6,7,8,9,10,11

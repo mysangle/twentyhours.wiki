@@ -18,6 +18,7 @@
 
 ### 프로젝트
 
+* [kiro-editor](https://github.com/rhysd/kiro-editor)
 * [peritext](https://github.com/inkandswitch/peritext)
 * [yorkie](https://github.com/yorkie-team)
 * [Yjs](https://yjs.dev/)

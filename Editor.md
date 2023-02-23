@@ -8,7 +8,6 @@
 * [Deep dive into Yrs architecture](https://bartoszsypytkowski.com/yrs-architecture/)
 * [Martin Kleppmann — CRDTs: The hard parts](https://www.youtube.com/watch?v=PMVBuMK_pJY)
 * [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/index.html)
-* [Build Your Own Text Editor의 Rust 버전](https://www.philippflenker.com/hecto/)
 
 ### Yjs
 

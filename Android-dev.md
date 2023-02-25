@@ -8,9 +8,10 @@
 * a fully functional Android app built entirely with Kotlin and Jetpack Compose
 * https://github.com/android/nowinandroid
 
-### DroidKaigi 2021 official app
+### Pokedex
 
-* https://github.com/DroidKaigi/conference-app-2021
+* Pokedex demonstrates modern Android development with Hilt, Coroutines, Flow, Jetpack (Room, ViewModel), and Material Design based on MVVM architecture
+* https://github.com/skydoves/Pokedex
 
 ### Square Workflow
 

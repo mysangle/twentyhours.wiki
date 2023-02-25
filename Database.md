@@ -1,16 +1,7 @@
-### Database Systems
+### Database 강의
 
-* CMU에서 2019년 가을에 연 Database 강의
-* https://15445.courses.cs.cmu.edu/fall2019/
-* Youtube에 오픈되어 있는 강의 시청함
-
-### Advanced Database Systems
-
-* CMU에서 2020년 봄에 연 Database 강의
-* https://15721.courses.cs.cmu.edu/spring2020/
-
-  * Course Introduction and History of Databases
-  * In-Memory Databases
+* Andy Pavlo의 강의가 거의 매년 있음
+  * https://www.cs.cmu.edu/~pavlo/
 
 ### Book
 

@@ -20,6 +20,7 @@
 * [kiro-editor](https://github.com/rhysd/kiro-editor)
 * [peritext](https://github.com/inkandswitch/peritext)
 * [yorkie](https://github.com/yorkie-team)
+* [Automerge](https://github.com/automerge)
 * [Yjs](https://yjs.dev/)
 * [helix](https://github.com/helix-editor/helix)
 * [lapce](https://github.com/lapce/lapce)

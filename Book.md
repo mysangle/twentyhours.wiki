@@ -59,6 +59,7 @@
 * Deep JavaScript: Theory and Techniques
 * Programming Rust: Fast, Safe Systems Development
 * Rust for Rustaceans
+* [Haskell in Depth](https://www.manning.com/books/haskell-in-depth)
 
 ### PL 관련 읽을 책
 

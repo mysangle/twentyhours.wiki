@@ -63,7 +63,6 @@
 
 ### PL 관련 읽을 책
 
-* 프로그래밍 언어 만들기
 * CPython 파헤치기
 * Engineering a Compiler
 * A Retargetable C Compiler: Design and implementation
@@ -86,3 +85,4 @@
 * [프로그래밍 언어 속 타입(가제)](https://blog.hjaem.info/2)
 * Learning Go
 * Concurrency in Go
+* [마츠모토 유키히로의 프로그래밍 언어 만들기](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=193405720)

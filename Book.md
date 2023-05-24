@@ -1,6 +1,6 @@
 ### 읽는중인 책
 
-* Metal by tutorial
+* Metal by Tutorials
   * chapter 1,2,3,4,5,6,7,8,9,10
 * [Programming Rust: Fast, Safe Systems Development](https://product.kyobobook.co.kr/detail/S000200629958)
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13

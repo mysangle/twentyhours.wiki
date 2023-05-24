@@ -69,6 +69,14 @@
 * Types And Programming Languages
 * [The Software Foundations series](https://softwarefoundations.cis.upenn.edu/)
 
+### 그래픽스 관련 읽을 책
+
+* Metal by Tutorials
+* The Ray Tracer Challenge
+* [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
+* [Ray Tracing: The Next Week](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
+* [Ray Tracing: The Rest Of Your Life](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html)
+
 ### Rust
 
 * [The Rust Programming Language](https://doc.rust-lang.org/book/)

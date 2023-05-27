@@ -51,6 +51,8 @@
 * [Rust Atomics and Locks](https://marabos.nl/atomics/)
 * [Software Architecture: The Hard Parts](https://www.oreilly.com/library/view/software-architecture-the/9781492086888/)
 * [Essentials of Compilation](https://mitpress.mit.edu/9780262047760/essentials-of-compilation/)
+* Computer Architecture A Quantitative Approach
+* Computer Organization and Design
 
 ### 언어 관련 읽을 책
 

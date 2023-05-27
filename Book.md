@@ -91,8 +91,8 @@
 ### 읽은 책
 
 * [Crafting Interpreters](http://www.craftinginterpreters.com/)
-* A Philosophy of Software Design
+* [A Philosophy of Software Design](https://web.stanford.edu/~ouster/cgi-bin/aposd.php)
 * [프로그래밍 언어 속 타입(가제)](https://blog.hjaem.info/2)
-* Learning Go
-* Concurrency in Go
+* [Learning Go](https://www.oreilly.com/library/view/learning-go/9781492077206/)
+* [Concurrency in Go](https://www.oreilly.com/library/view/concurrency-in-go/9781491941294/)
 * [마츠모토 유키히로의 프로그래밍 언어 만들기](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=193405720)

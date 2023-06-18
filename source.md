@@ -17,6 +17,8 @@
   * A hardware-accelerated GPU terminal emulator powered by WebGPU, focusing to run in desktops and browsers.
 * [gitoxide](https://github.com/Byron/gitoxide)
   * An idiomatic, lean, fast & safe pure Rust implementation of Git
+* [rkyv](https://github.com/rkyv/rkyv)
+  * Zero-copy deserialization framework for Rust
 
 ## Swift
 * [SwiftTUI](https://github.com/rensbreur/SwiftTUI)

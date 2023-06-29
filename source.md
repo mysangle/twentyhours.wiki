@@ -37,8 +37,6 @@
 * * A fully functional Android app built entirely with Kotlin and Jetpack Compose
 
 ## Javascript
-* [automerge](https://github.com/automerge/automerge)
-  * A JSON-like data structure (a CRDT) that can be modified concurrently by different users, and merged again automatically.
 * [yjs](https://github.com/yjs/yjs)
   * Shared data types for building collaborative software
 * [Babylon](https://github.com/BabylonJS/Babylon.js)

@@ -8,6 +8,8 @@
 * [Deep dive into Yrs architecture](https://bartoszsypytkowski.com/yrs-architecture/)
 * [Martin Kleppmann — CRDTs: The hard parts](https://www.youtube.com/watch?v=PMVBuMK_pJY)
 * [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/index.html)
+* [Peritext: A CRDT for Rich-Text Collaboration](https://www.inkandswitch.com/peritext/)
+* [Papyrus: rich text CRDT from 2012](https://github.com/gritzko/citrea-model/blob/master/story.md)
 
 ### Yjs
 

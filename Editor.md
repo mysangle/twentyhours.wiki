@@ -24,6 +24,7 @@
 * [yorkie](https://github.com/yorkie-team)
 * [Automerge](https://github.com/automerge)
 * [Yjs](https://yjs.dev/)
+* [Papyrus](https://github.com/gritzko/citrea-model)
 * [helix](https://github.com/helix-editor/helix)
 * [lapce](https://github.com/lapce/lapce)
 * [zee](https://github.com/zee-editor/zee)

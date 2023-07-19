@@ -87,6 +87,7 @@
 * [The Rust Performance Book](https://nnethercote.github.io/perf-book/introduction.html)
 * [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
 * [Rust and WebAssmbly](https://rustwasm.github.io/docs/book/)
+* [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
 
 ### 읽은 책
 

@@ -74,7 +74,7 @@
 ### 그래픽스 관련 읽을 책
 
 * Metal by Tutorials
-* The Ray Tracer Challenge
+* [The Ray Tracer Challenge](http://raytracerchallenge.com/)
 * [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
 * [Ray Tracing: The Next Week](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
 * [Ray Tracing: The Rest Of Your Life](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html)

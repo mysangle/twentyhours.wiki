@@ -1,3 +1,49 @@
+### 언어 관련 읽을 책
+
+- [ ] [Real World OCaml](https://dev.realworldocaml.org/)
+- [ ] [Zig Language Reference](https://ziglang.org/documentation/master/)
+- [ ] Deep JavaScript: Theory and Techniques
+- [ ] Programming Rust: Fast, Safe Systems Development
+- [ ] Rust for Rustaceans
+- [ ] [Haskell in Depth](https://www.manning.com/books/haskell-in-depth)
+- [x] [Learning Go](https://www.oreilly.com/library/view/learning-go/9781492077206/)
+- [x] [Concurrency in Go](https://www.oreilly.com/library/view/concurrency-in-go/9781491941294/)
+
+### PL 관련 읽을 책
+
+- [ ] CPython 파헤치기
+- [ ] Engineering a Compiler
+- [ ] A Retargetable C Compiler: Design and implementation
+- [ ] Types And Programming Languages
+- [ ] [The Software Foundations series](https://softwarefoundations.cis.upenn.edu/)
+- [x] [Crafting Interpreters](http://www.craftinginterpreters.com/)
+- [x] [프로그래밍 언어 속 타입(가제)](https://blog.hjaem.info/2)
+- [x] [마츠모토 유키히로의 프로그래밍 언어 만들기](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=193405720)
+
+### 그래픽스 관련 읽을 책
+
+- [ ] [Real-Time Rendering](https://www.realtimerendering.com/)
+- [ ] Metal by Tutorials
+- [ ] [The Ray Tracer Challenge](http://raytracerchallenge.com/)
+- [ ] [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
+- [ ] [Ray Tracing: The Next Week](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
+- [ ] [Ray Tracing: The Rest Of Your Life](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html)
+
+### Rust
+
+- [ ] [The Rust Programming Language](https://doc.rust-lang.org/book/)
+- [ ] [The Rustonomicon](https://doc.rust-lang.org/nomicon/)
+- [ ] [The Rust Unstable Book](https://doc.rust-lang.org/beta/unstable-book/)
+- [ ] [The Rust Performance Book](https://nnethercote.github.io/perf-book/introduction.html)
+- [ ] [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
+- [ ] [Rust and WebAssmbly](https://rustwasm.github.io/docs/book/)
+- [ ] [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
+- [ ] [Effective Rust](https://www.lurklurk.org/effective-rust/)
+
+### 그외
+
+- [x] [A Philosophy of Software Design](https://web.stanford.edu/~ouster/cgi-bin/aposd.php)
+
 ### 읽는중인 책
 
 * Metal by Tutorials
@@ -54,50 +100,5 @@
 * Computer Architecture A Quantitative Approach
 * Computer Organization and Design
 
-### 언어 관련 읽을 책
-
-- [ ] [Real World OCaml](https://dev.realworldocaml.org/)
-- [ ] [Zig Language Reference](https://ziglang.org/documentation/master/)
-- [ ] Deep JavaScript: Theory and Techniques
-- [ ] Programming Rust: Fast, Safe Systems Development
-- [ ] Rust for Rustaceans
-- [ ] [Haskell in Depth](https://www.manning.com/books/haskell-in-depth)
-- [x] [Learning Go](https://www.oreilly.com/library/view/learning-go/9781492077206/)
-- [x] [Concurrency in Go](https://www.oreilly.com/library/view/concurrency-in-go/9781491941294/)
-
-### PL 관련 읽을 책
-
-- [ ] CPython 파헤치기
-- [ ] Engineering a Compiler
-- [ ] A Retargetable C Compiler: Design and implementation
-- [ ] Types And Programming Languages
-- [ ] [The Software Foundations series](https://softwarefoundations.cis.upenn.edu/)
-- [x] [Crafting Interpreters](http://www.craftinginterpreters.com/)
-- [x] [프로그래밍 언어 속 타입(가제)](https://blog.hjaem.info/2)
-- [x] [마츠모토 유키히로의 프로그래밍 언어 만들기](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=193405720)
-
-### 그래픽스 관련 읽을 책
-
-- [ ] [Real-Time Rendering](https://www.realtimerendering.com/)
-- [ ] Metal by Tutorials
-- [ ] [The Ray Tracer Challenge](http://raytracerchallenge.com/)
-- [ ] [Ray Tracing in One Weekend](https://raytracing.github.io/books/RayTracingInOneWeekend.html)
-- [ ] [Ray Tracing: The Next Week](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
-- [ ] [Ray Tracing: The Rest Of Your Life](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html)
-
-### Rust
-
-- [ ] [The Rust Programming Language](https://doc.rust-lang.org/book/)
-- [ ] [The Rustonomicon](https://doc.rust-lang.org/nomicon/)
-- [ ] [The Rust Unstable Book](https://doc.rust-lang.org/beta/unstable-book/)
-- [ ] [The Rust Performance Book](https://nnethercote.github.io/perf-book/introduction.html)
-- [ ] [Rust Design Patterns](https://rust-unofficial.github.io/patterns/)
-- [ ] [Rust and WebAssmbly](https://rustwasm.github.io/docs/book/)
-- [ ] [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
-- [ ] [Effective Rust](https://www.lurklurk.org/effective-rust/)
-
-### 그외
-
-- [x] [A Philosophy of Software Design](https://web.stanford.edu/~ouster/cgi-bin/aposd.php)
 
 

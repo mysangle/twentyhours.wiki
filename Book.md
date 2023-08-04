@@ -39,6 +39,7 @@
 - [ ] [Rust and WebAssmbly](https://rustwasm.github.io/docs/book/)
 - [ ] [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
 - [ ] [Effective Rust](https://www.lurklurk.org/effective-rust/)
+- [ ] [Rust Atomics and Locks](https://marabos.nl/atomics/)
 
 ### 그외
 
@@ -94,7 +95,6 @@
 * The Garbage Collection Handbook: The Art of Automatic Memory Management
 * Java 언어로 배우는 디자인 패턴 입문 멀티 쓰레드 편
 * [Programming Languages: Application and Interpretation](https://www.plai.org/)
-* [Rust Atomics and Locks](https://marabos.nl/atomics/)
 * [Software Architecture: The Hard Parts](https://www.oreilly.com/library/view/software-architecture-the/9781492086888/)
 * [Essentials of Compilation](https://mitpress.mit.edu/9780262047760/essentials-of-compilation/)
 * Computer Architecture A Quantitative Approach

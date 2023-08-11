@@ -44,6 +44,7 @@
 ### 그외
 
 - [x] [A Philosophy of Software Design](https://web.stanford.edu/~ouster/cgi-bin/aposd.php)
+- [x] [데이터 중심 애플리케이션 설계](https://www.yes24.com/Product/Goods/59566585?pid=123487&cosemkid=go16406746660905354&gclid=Cj0KCQjwuNemBhCBARIsADp74QQewyqWUwky5zgKhIL7qnKHU2nwZJG_x0GdnkPzCpZNXnIEkAk4AJgaAr5sEALw_wcB)
 
 ### 읽는중인 책
 

@@ -11,7 +11,7 @@
 
 ### PL 관련 읽을 책
 
-- [ ] CPython 파헤치기
+- [ ] [CPython 파헤치기](https://www.yes24.com/Product/Goods/112893907)
 - [ ] Engineering a Compiler
 - [ ] A Retargetable C Compiler: Design and implementation
 - [ ] Types And Programming Languages

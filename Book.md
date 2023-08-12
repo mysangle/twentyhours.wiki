@@ -6,6 +6,7 @@
 - [ ] Programming Rust: Fast, Safe Systems Development
 - [ ] Rust for Rustaceans
 - [ ] [Haskell in Depth](https://www.manning.com/books/haskell-in-depth)
+- [ ] [효과적인 Go 프로그래밍](https://gosudaweb.gitbooks.io/effective-go-in-korean/content/)
 - [x] [Learning Go](https://www.oreilly.com/library/view/learning-go/9781492077206/)
 - [x] [Concurrency in Go](https://www.oreilly.com/library/view/concurrency-in-go/9781491941294/)
 

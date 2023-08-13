@@ -40,7 +40,7 @@
 - [ ] [Rust and WebAssmbly](https://rustwasm.github.io/docs/book/)
 - [ ] [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
 - [ ] [Effective Rust](https://www.lurklurk.org/effective-rust/)
-- [ ] [Rust Atomics and Locks](https://marabos.nl/atomics/)
+- [x] [Rust Atomics and Locks](https://marabos.nl/atomics/)
 
 ### 그외
 

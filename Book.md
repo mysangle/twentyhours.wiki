@@ -13,7 +13,7 @@
 ### PL 관련 읽을 책
 
 - [ ] [CPython 파헤치기](https://www.yes24.com/Product/Goods/112893907)
-- [ ] Engineering a Compiler
+- [ ] [Engineering a Compiler](https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0)
 - [ ] A Retargetable C Compiler: Design and implementation
 - [ ] Types And Programming Languages
 - [ ] [The Software Foundations series](https://softwarefoundations.cis.upenn.edu/)

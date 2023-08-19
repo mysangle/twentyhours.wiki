@@ -1,4 +1,4 @@
-### 언어 관련 읽을 책
+### 언어 관련 책
 
 - [ ] [Real World OCaml](https://dev.realworldocaml.org/)
 - [ ] [Zig Language Reference](https://ziglang.org/documentation/master/)
@@ -10,7 +10,7 @@
 - [x] [Learning Go](https://www.oreilly.com/library/view/learning-go/9781492077206/)
 - [x] [Concurrency in Go](https://www.oreilly.com/library/view/concurrency-in-go/9781491941294/)
 
-### PL 관련 읽을 책
+### PL 관련 책
 
 - [ ] [CPython 파헤치기](https://www.yes24.com/Product/Goods/112893907)
 - [ ] [Engineering a Compiler](https://shop.elsevier.com/books/engineering-a-compiler/cooper/978-0-12-815412-0)
@@ -21,7 +21,7 @@
 - [x] [프로그래밍 언어 속 타입(가제)](https://blog.hjaem.info/2)
 - [x] [마츠모토 유키히로의 프로그래밍 언어 만들기](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=193405720)
 
-### 그래픽스 관련 읽을 책
+### 그래픽스 관련 책
 
 - [ ] [Real-Time Rendering](https://www.realtimerendering.com/)
 - [ ] Metal by Tutorials

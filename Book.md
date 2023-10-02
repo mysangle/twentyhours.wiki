@@ -9,6 +9,7 @@
 - [ ] [효과적인 Go 프로그래밍](https://gosudaweb.gitbooks.io/effective-go-in-korean/content/)
 - [x] [Learning Go](https://www.oreilly.com/library/view/learning-go/9781492077206/)
 - [x] [Concurrency in Go](https://www.oreilly.com/library/view/concurrency-in-go/9781491941294/)
+- [ ] [모던 자바스크립트 튜토리얼](https://ko.javascript.info/)
 
 ### PL 관련 책
 

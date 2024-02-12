@@ -103,6 +103,6 @@
 * [Essentials of Compilation](https://mitpress.mit.edu/9780262047760/essentials-of-compilation/)
 * Computer Architecture A Quantitative Approach
 * Computer Organization and Design
-
+* Algorithmic problem solving
 
 

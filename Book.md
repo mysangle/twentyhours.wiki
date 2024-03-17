@@ -104,5 +104,6 @@
 * Computer Architecture A Quantitative Approach
 * Computer Organization and Design
 * Algorithmic problem solving
+* Category Theory for Programmers
 
 

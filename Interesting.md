@@ -14,6 +14,16 @@
 * A post-modern modal text editor.
 * https://github.com/helix-editor/helix
 
+### Loro
+
+* Reimagine state management with CRDTs. Make your app collaborative effortlessly
+* https://github.com/loro-dev/loro
+
+### Jacobin
+
+* A more than minimal JVM written in Go and capable of running Java 17 classes
+* https://github.com/platypusguy/jacobin
+
 ### libp2p
 
 * A modular network stack

@@ -1,6 +1,5 @@
 ### Axum
 
-* rust 공부를 위한 소스 분석
 * axum is a web application framework that focuses on ergonomics and modularity.
 * https://github.com/tokio-rs/axum
 

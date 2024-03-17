@@ -27,7 +27,6 @@
 
 * A modular network stack
 * https://github.com/libp2p
-* p2p 관련하여 지켜보는 프로젝트
 
 ### Babylon.js
 

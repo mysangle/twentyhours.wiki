@@ -6,3 +6,15 @@
 * [SNU OS 수업 노트 필기](https://github.com/simnalamburt/snucse/blob/main/Operating%20Systems/note.md)
 * [Logic Matters](https://www.logicmatters.net/categories/)
 * [proc-macro-workshop](https://github.com/dtolnay/proc-macro-workshop)
+
+# MOOC
+
+* Distributed Systems
+  * MIT 6.5840 - Spring 2024
+  * https://pdos.csail.mit.edu/6.824/index.html
+* ADVANCED DATABASE SYSTEMS
+  * CMU 15-721 - Spring 2024
+  * https://15721.courses.cs.cmu.edu/spring2024/
+* Advanced Compilers
+  * CS 6120 - Spring 2023
+  * https://www.cs.cornell.edu/courses/cs6120/2023fa/

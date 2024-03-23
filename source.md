@@ -3,6 +3,8 @@
 ## Rust
 * [helix](https://github.com/helix-editor/helix)
   * A post-modern modal text editor.
+* [Loro](https://github.com/loro-dev/loro)
+  * Reimagine state management with CRDTs. Make your app collaborative effortlessly.
 * [axum](https://github.com/tokio-rs/axum)
   * Ergonomic and modular web framework built with Tokio, Tower, and Hyper
 * [lapce](https://github.com/lapce/lapce)
@@ -27,6 +29,8 @@
   * A lightweight 3D renderer for SwiftUI.
 
 ## Go
+* [Jacobin](https://github.com/platypusguy/jacobin)
+  * A more than minimal JVM written in Go and capable of running Java 17 classes.
 * [Yorkie](https://github.com/yorkie-team/yorkie)
   * Yorkie is a document store for collaborative applications.
 * [libp2p](https://github.com/libp2p/go-libp2p)

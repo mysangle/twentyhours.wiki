@@ -6,6 +6,5 @@
 * [외국어](https://github.com/mysangle/twentyhours/wiki/Language)
 * [안드로이드 앱 개발](https://github.com/mysangle/twentyhours/wiki/Android-dev)
 * [iOS 앱 개발](https://github.com/mysangle/twentyhours/wiki/iOS-dev)
-* [관심](https://github.com/mysangle/twentyhours/wiki/Interesting)
 * [Links](https://github.com/mysangle/twentyhours/wiki/useful-links)
 * [Open Sources](https://github.com/mysangle/twentyhours/wiki/source)

@@ -6,6 +6,7 @@
 * [SNU OS 수업 노트 필기](https://github.com/simnalamburt/snucse/blob/main/Operating%20Systems/note.md)
 * [Logic Matters](https://www.logicmatters.net/categories/)
 * [proc-macro-workshop](https://github.com/dtolnay/proc-macro-workshop)
+* [awesome-browser](https://github.com/ZeroX-DG/awesome-browser?tab=readme-ov-file)
 
 # MOOC
 

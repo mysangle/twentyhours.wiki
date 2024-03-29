@@ -19,3 +19,6 @@
 * Advanced Compilers
   * CS 6120 - Spring 2023
   * https://www.cs.cornell.edu/courses/cs6120/2023fa/
+* Andreas Kling
+  * Live coding about SerenityOS and Ladybird, an operating system and a web browser!
+  * https://www.youtube.com/@awesomekling

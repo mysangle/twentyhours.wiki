@@ -105,5 +105,6 @@
 * Computer Organization and Design
 * Algorithmic problem solving
 * Category Theory for Programmers
+* [Principles of Computer System Design: An Introduction](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/pages/online-textbook/)
 
 

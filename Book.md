@@ -41,6 +41,7 @@
 - [ ] [Rust and WebAssmbly](https://rustwasm.github.io/docs/book/)
 - [ ] [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
 - [ ] [Effective Rust](https://www.lurklurk.org/effective-rust/)
+- [ ] [Rust for Rustaceans]
 - [x] [Rust Atomics and Locks](https://marabos.nl/atomics/)
 
 ### 그외
@@ -51,22 +52,10 @@
 
 ### 읽는중인 책
 
-* Metal by Tutorials
-  * chapter 1,2,3,4,5,6,7,8,9,10
-* [Programming Rust: Fast, Safe Systems Development](https://product.kyobobook.co.kr/detail/S000200629958)
-  * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13
-* Rust for Rustaceans
-  * chapter 1,2,3,4,5,6
 * [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/)
   * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25 ~ 34), Persistence(35)
-* Effective TypeScript
-  * item 1,2,3,4,5,6,7,8,9,10,11
-* Engineering a Compiler
-  * chapter 1
 * [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
   * Part 1,2,3
-* High Performance MySQL
-  * chapter 1,2,3,4,5,6,7,8
 * Database Internals: A Deep Dive into How Distributed Data Systems Work
   * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13
 

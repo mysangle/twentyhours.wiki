@@ -41,7 +41,7 @@
 - [ ] [Rust and WebAssmbly](https://rustwasm.github.io/docs/book/)
 - [ ] [The Embedded Rust Book](https://docs.rust-embedded.org/book/)
 - [ ] [Effective Rust](https://www.lurklurk.org/effective-rust/)
-- [ ] [Rust for Rustaceans]
+- [ ] Rust for Rustaceans
 - [x] [Rust Atomics and Locks](https://marabos.nl/atomics/)
 
 ### 그외
@@ -49,15 +49,9 @@
 - [x] [CODE 코드 하드웨어와 소프트웨어에 숨어 있는 언어 ](https://www.yes24.com/Product/Goods/16667186)
 - [x] [A Philosophy of Software Design](https://web.stanford.edu/~ouster/cgi-bin/aposd.php)
 - [x] [데이터 중심 애플리케이션 설계](https://www.yes24.com/Product/Goods/59566585)
-
-### 읽는중인 책
-
-* [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/)
-  * Intro(1 ~ 2), Virtualization(3 ~ 24), Concurrency(25 ~ 34), Persistence(35)
-* [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
-  * Part 1,2,3
-* Database Internals: A Deep Dive into How Distributed Data Systems Work
-  * chapter 1,2,3,4,5,6,7,8,9,10,11,12,13
+- [x] [Operating Systems: Three Easy Pieces](https://pages.cs.wisc.edu/~remzi/OSTEP/)
+- [ ] [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
+- [x] Database Internals: A Deep Dive into How Distributed Data Systems Work
 
 ### 읽을 책
 

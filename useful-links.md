@@ -13,6 +13,9 @@
 * Distributed Systems
   * MIT 6.5840 - Spring 2024
   * https://pdos.csail.mit.edu/6.824/index.html
+* Algorithm
+  * 6.851: Advanced Data Structures
+  * https://courses.csail.mit.edu/6.851/
 * ADVANCED DATABASE SYSTEMS
   * CMU 15-721 - Spring 2024
   * https://15721.courses.cs.cmu.edu/spring2024/

@@ -5,6 +5,8 @@
   * A post-modern modal text editor.
 * [Loro](https://github.com/loro-dev/loro)
   * Reimagine state management with CRDTs. Make your app collaborative effortlessly.
+* [rjvm](https://github.com/andreabergia/rjvm)
+  * A tiny JVM written in Rust. Learning project
 * [axum](https://github.com/tokio-rs/axum)
   * Ergonomic and modular web framework built with Tokio, Tower, and Hyper
 * [lapce](https://github.com/lapce/lapce)

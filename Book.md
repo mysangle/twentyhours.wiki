@@ -90,5 +90,9 @@
 * Category Theory for Programmers
 * [Principles of Computer System Design: An Introduction](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/pages/online-textbook/)
 * [Tidy First](https://www.oreilly.com/library/view/tidy-first/9781098151232/)
+* [JVM 밑바닥까지 파헤치기 자동 메모리 관리, 실행 서브시스템, 컴파일, 동시성 ](https://www.yes24.com/Product/Goods/126114513)
+* [논리적 사고를 기르는 알고리즘 수업 알고리즘보다 먼저 공부하는 알고리즘 사고 방식](https://www.yes24.com/Product/Goods/124613400)
+* [125가지 문자열 알고리듬](https://www.yes24.com/Product/Goods/125973985)
+
 
 

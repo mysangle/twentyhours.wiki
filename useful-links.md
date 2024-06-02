@@ -22,6 +22,12 @@
 * Advanced Compilers
   * CS 6120 - Spring 2023
   * https://www.cs.cornell.edu/courses/cs6120/2023fa/
+* Program Analysis: Theories and Practices
+  * SNU 4541.664A - 2023
+  * http://kwangkeunyi.snu.ac.kr/4541.664A/23/
+* Programming Languages
+  * SNU 4190.310 - Spring 2024
+  * http://kwangkeunyi.snu.ac.kr/4190.310/24/
 * Andreas Kling
   * Live coding about SerenityOS and Ladybird, an operating system and a web browser!
   * https://www.youtube.com/@awesomekling

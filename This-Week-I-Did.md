@@ -2,6 +2,7 @@
 
 * 컴퓨터
 * * Browser engineering: 8과, 9과
+* * MIT 6.5840 Distributed Systems: Lecture 16
 * 외국어
 * * 일본어 동영상 3
 * * 홀로서기 일본어 교실 26과, 27과

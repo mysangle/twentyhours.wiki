@@ -2,7 +2,7 @@
 
 * 컴퓨터
 * * Browser engineering: 8과, 9과
-* * MIT 6.5840 Distributed Systems: Lecture 16
+* * MIT 6.5840 Distributed Systems: Lecture 16, 17, 18
 * 외국어
 * * 일본어 동영상 3
 * * 홀로서기 일본어 교실 26과, 27과
@@ -11,4 +11,4 @@
 * * 종합기초 스페인어 5과
 * 운동
 * * 푸시업: 20, 20, 10
-* * 악력기: 100, 30, 50
+* * 악력기: 100, 30, 50, 30

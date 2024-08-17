@@ -21,7 +21,7 @@
 - [x] [Crafting Interpreters](http://www.craftinginterpreters.com/)
 - [x] [프로그래밍 언어 속 타입(가제)](https://blog.hjaem.info/2)
 - [x] [마츠모토 유키히로의 프로그래밍 언어 만들기](https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=193405720)
-- [ ] [JVM 밑바닥까지 파헤치기 자동 메모리 관리, 실행 서브시스템, 컴파일, 동시성 ](https://www.yes24.com/Product/Goods/126114513)
+- [x] [JVM 밑바닥까지 파헤치기 자동 메모리 관리, 실행 서브시스템, 컴파일, 동시성 ](https://www.yes24.com/Product/Goods/126114513)
 - [ ] [Introduction to Compilers and Language Design](https://www3.nd.edu/~dthain/compilerbook/)
 
 ### 그래픽스 관련 책

@@ -8,5 +8,3 @@
 * [안드로이드 앱 개발](https://github.com/mysangle/twentyhours/wiki/Android-dev)
 * [iOS 앱 개발](https://github.com/mysangle/twentyhours/wiki/iOS-dev)
 * [Open Sources](https://github.com/mysangle/twentyhours/wiki/source)
-
-* [This Month I Did](https://github.com/mysangle/twentyhours/wiki/This-Month-I-Did)

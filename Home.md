@@ -2,6 +2,7 @@
 
 * [책](https://github.com/mysangle/twentyhours/wiki/Book)
 * [Editor](https://github.com/mysangle/twentyhours/wiki/Editor)
+* [Web Browser](https://github.com/mysangle/twentyhours/wiki/Web-Browser)
 * [Database](https://github.com/mysangle/twentyhours/wiki/Database)
 * [Links](https://github.com/mysangle/twentyhours/wiki/useful-links)
 * [외국어](https://github.com/mysangle/twentyhours/wiki/Language)

@@ -4,6 +4,11 @@
 
 * [Web Browser Engineering](https://browser.engineering/index.html)
 
+## 참고할 블로그
+
+* [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)
+* [WebGPU Unleashed: A Practical Tutorial](https://shi-yan.github.io/webgpuunleashed/)
+
 ## 구현 참고를 위한 오픈 소스
 
 * retina

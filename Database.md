@@ -5,12 +5,12 @@
   * Intro to Database Systems
     * CMU 15-445/645 - Fall 2024
     * https://15445.courses.cs.cmu.edu/fall2024/
+  * ADVANCED DATABASE SYSTEMS
+    * CMU 15-721 - Spring 2024
+    * https://15721.courses.cs.cmu.edu/spring2024/
 * Distributed Systems
   * MIT 6.5840 - Spring 2024
   * https://pdos.csail.mit.edu/6.824/index.html
-* ADVANCED DATABASE SYSTEMS
-  * CMU 15-721 - Spring 2024
-  * https://15721.courses.cs.cmu.edu/spring2024/
 
 ### Book
 

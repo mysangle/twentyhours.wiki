@@ -4,13 +4,13 @@
 
 * [Web Browser Engineering](https://browser.engineering/index.html)
 
-## 참고할 블로그
+## 참고할 글
 
 * [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)
 * [WebGPU Unleashed: A Practical Tutorial](https://shi-yan.github.io/webgpuunleashed/)
 * [Learn Wgpu](https://sotrh.github.io/learn-wgpu/#what-is-wgpu)
 
-## 구현 참고를 위한 오픈 소스
+## 참고를 위한 오픈 소스
 
 * retina
   * rust로 구현한 간단한 초기 버전

@@ -1,4 +1,4 @@
-### Database 강의
+### 강의
 
 * Andy Pavlo의 강의가 거의 매년 있음
   * https://www.cs.cmu.edu/~pavlo/

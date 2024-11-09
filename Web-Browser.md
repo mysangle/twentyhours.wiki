@@ -8,6 +8,7 @@
 
 * [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)
 * [WebGPU Unleashed: A Practical Tutorial](https://shi-yan.github.io/webgpuunleashed/)
+* [Learn Wgpu](https://sotrh.github.io/learn-wgpu/#what-is-wgpu)
 
 ## 구현 참고를 위한 오픈 소스
 

@@ -1,8 +1,10 @@
 # Web Browser
 
-## 기본적인 웹 브라우져 구현에 대해 공부하기
-  * [Web Browser Engineering](https://browser.engineering/index.html)
-    * 파이썬으로 웹 브라우져를 만들어보기
+## 기본적인 웹 브라우져 구현에 대해 공부해 볼 수 있는 Web Browser Engineering 이라는 책이 있다.
+
+* [Web Browser Engineering](https://browser.engineering/index.html)
+  * 파이썬으로 웹 브라우져를 만들어보는 책
+
 ## WebGPU 공부
 
 * WebGPU의 rust 구현인 wgpu 사용법 배우기

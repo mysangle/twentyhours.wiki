@@ -9,6 +9,11 @@
 
 * https://loro.dev/docs
 
+### 3. [cola](https://github.com/nomad/cola)를 구현한 개발자가 적은 블로그 글을 살펴본다.
+
+* 앞부분에 기본적인 CRDT에 대한 설명이 있고, 뒷 부분에 cola의 구현에 대한 내용이 있다.
+* [cola: a text CRDT for real-time collaborative editing](https://nomad.foo/blog/cola)
+
 ## 참고할 글
 
 * [Matt Weidner의 블로그](https://mattweidner.com/)

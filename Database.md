@@ -1,21 +1,36 @@
+### Database
+
+### 1. Andy Pavlo의 데이터 베이스 강의를 듣는다.
+
+* 매년 가을 학기에 열리고 있다.
+* 시간이 되면 교재인 Database System Concepts도 같이 읽으면 좋을 것 같다.(본인은 읽지 않았음)
+* Intro to Database Systems
+    * CMU 15-445/645 - Fall 2024
+    * https://15445.courses.cs.cmu.edu/fall2024/
+
+### 2. 분산 환경에 대한 공부를 한다.
+
+* [데이터 중심 애플리케이션 설계](https://www.yes24.com/Product/Goods/59566585)를 읽어서 기본 개념을 읽힌다.
+* MIT의 강의를 듣는다.
+  * 이 강의도 매년 봄에 열린다.
+  * Distributed Systems
+    * MIT 6.5840 - Spring 2024
+    * https://pdos.csail.mit.edu/6.824/index.html
+
+### 3. PostgreSQL의 구현이 어떻게 되어 있는지 확인한다.
+
+* [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
+
 ### 강의
 
 * Andy Pavlo의 강의가 거의 매년 있음
   * https://www.cs.cmu.edu/~pavlo/
-  * Intro to Database Systems
-    * CMU 15-445/645 - Fall 2024
-    * https://15445.courses.cs.cmu.edu/fall2024/
   * ADVANCED DATABASE SYSTEMS
     * CMU 15-721 - Spring 2024
     * https://15721.courses.cs.cmu.edu/spring2024/
-* Distributed Systems
-  * MIT 6.5840 - Spring 2024
-  * https://pdos.csail.mit.edu/6.824/index.html
 
 ### Book
 
 * Database Internals: A Deep Dive into How Distributed Data Systems Work
-* [데이터 중심 애플리케이션 설계](https://www.yes24.com/Product/Goods/59566585)
-* PostgreSQL 14 Internals
 * High Performance MySQL
 

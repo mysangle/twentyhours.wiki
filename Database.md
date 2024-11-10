@@ -3,7 +3,7 @@
 ### 1. 일반적인 데이터베이스 개념에 대한 강의를 듣는다.
 
 * Andy Pavlo의 강의가 매년 가을 학기에 열리고 있다.
-* 시간이 되면 교재인 Database System Concepts도 같이 읽으면 좋을 것 같다.(본인은 읽지 않았음)
+* 시간이 되면 교재인 [Database System Concepts](https://db-book.com/)도 같이 읽으면 좋을 것 같다.(본인은 읽지 않았음)
 * Intro to Database Systems
     * CMU 15-445/645 - Fall 2024
     * https://15445.courses.cs.cmu.edu/fall2024/
@@ -37,6 +37,9 @@
 
 ## Book
 
-* Database Internals: A Deep Dive into How Distributed Data Systems Work
-* High Performance MySQL
+* [Database System Concepts](https://db-book.com/)
+* [데이터 중심 애플리케이션 설계](https://www.yes24.com/Product/Goods/59566585)
+* [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
+* [Database Internals: A Deep Dive into How Distributed Data Systems Work](https://www.databass.dev/)
+* [High Performance MySQL](https://www.oreilly.com/library/view/high-performance-mysql/9781492080503/)
 

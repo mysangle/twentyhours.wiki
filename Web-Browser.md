@@ -23,7 +23,7 @@
   * rust로 구현한 간단한 초기 버전
   * https://github.com/usadson/retina
 * gosub-engine 
-  * rust로 구현한 browser engine
+  * rust로 구현한 Browser engine
   * https://github.com/gosub-io/gosub-engine
 * boa
   * rust로 구현한 Javascript engine

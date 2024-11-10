@@ -5,7 +5,7 @@
 * [Web Browser Engineering](https://browser.engineering/index.html)
   * 파이썬으로 웹 브라우져를 만들어보는 책
 
-### WebGPU 공부
+### 웹 브라우져의 UI를 WebGPU로 구현하기 위해 다음의 내용을 공부한다.
 
 * WebGPU의 rust 구현인 wgpu 사용법 배우기
   * [Learn Wgpu](https://sotrh.github.io/learn-wgpu/#what-is-wgpu)

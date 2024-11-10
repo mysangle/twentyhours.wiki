@@ -1,14 +1,19 @@
 # Web Browser
 
-## Book
+## 기본적인 웹 브라우져 구현에 대해 공부하기
+  * [Web Browser Engineering](https://browser.engineering/index.html)
+    * 파이썬으로 웹 브라우져를 만들어보기
+## WebGPU 공부
 
-* [Web Browser Engineering](https://browser.engineering/index.html)
+* WebGPU의 rust 구현인 wgpu 사용법 배우기
+  * [Learn Wgpu](https://sotrh.github.io/learn-wgpu/#what-is-wgpu)
+* WebGPU tutorial
+  * WebGPU를 지원하는 웹 브라우져에서 확인해가면서 공부해 볼 수 있다.
+  * [WebGPU Unleashed: A Practical Tutorial](https://shi-yan.github.io/webgpuunleashed/)
 
-## 참고할 글
+## 참고할 만한 글
 
 * [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)
-* [WebGPU Unleashed: A Practical Tutorial](https://shi-yan.github.io/webgpuunleashed/)
-* [Learn Wgpu](https://sotrh.github.io/learn-wgpu/#what-is-wgpu)
 
 ## 참고를 위한 오픈 소스
 

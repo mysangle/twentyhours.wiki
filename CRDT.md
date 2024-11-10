@@ -2,6 +2,10 @@
 
 ### 1. CRDT가 무었인지 살펴본다.
 
+* [How CRDTs make multiplayer text editing part of Zed's DNA](https://zed.dev/blog/crdts)
+* [cola](https://github.com/nomad/cola)를 구현한 개발자가 적은 블로그 글을 살펴본다.
+  * 앞부분에 기본적인 CRDT에 대한 설명이 있고, 뒷 부분에 cola의 구현에 대한 내용이 있다.
+  * [cola: a text CRDT for real-time collaborative editing](https://nomad.foo/blog/cola)
 * Matthew Weidner의 시리즈 글을 읽어본다.
   * 총 4부분으로 되어 있다.
   * [CRDT Survey](https://mattweidner.com/2023/09/26/crdt-survey-1.html)
@@ -9,11 +13,6 @@
 ### 2. CRDT를 구현한 loro가 어떤 기능을 가지고 있는지 살펴본다.
 
 * https://loro.dev/docs
-
-### 3. [cola](https://github.com/nomad/cola)를 구현한 개발자가 적은 블로그 글을 살펴본다.
-
-* 앞부분에 기본적인 CRDT에 대한 설명이 있고, 뒷 부분에 cola의 구현에 대한 내용이 있다.
-* [cola: a text CRDT for real-time collaborative editing](https://nomad.foo/blog/cola)
 
 ## 참고할 글
 

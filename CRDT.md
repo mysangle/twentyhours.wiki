@@ -10,7 +10,7 @@
   * 총 4부분으로 되어 있다.
   * [CRDT Survey](https://mattweidner.com/2023/09/26/crdt-survey-1.html)
 
-### 2. CRDT를 구현한 loro가 어떤 기능을 가지고 있는지 살펴본다.
+### 2. CRDT를 구현한 [Loro](https://github.com/loro-dev/loro)가 어떤 기능을 가지고 있는지 살펴본다.
 
 * https://loro.dev/docs
 

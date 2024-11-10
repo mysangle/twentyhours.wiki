@@ -19,16 +19,18 @@
 
 ## 참고를 위한 오픈 소스
 
-
-* gosub-engine 
+* Gosub-engine 
   * rust로 구현한 Browser engine
   * https://github.com/gosub-io/gosub-engine
 * Vello
   * 2D graphics rendering engine in rust
   * https://github.com/linebender/vello
-* retina
+* Retina
   * rust로 구현한 간단한 초기 버전
   * https://github.com/usadson/retina
-* boa
-  * rust로 구현한 Javascript engine
+* Boa
+  * an embeddable and experimental Javascript engine written in Rust
   * https://github.com/boa-dev/boa
+* Nova
+  * a JavaScript and WebAssembly engine written in Rust
+  * https://github.com/trynova/nova?tab=readme-ov-file

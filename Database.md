@@ -1,8 +1,8 @@
 ## Database
 
-### 1. Andy Pavlo의 데이터 베이스 강의를 듣는다.
+### 1. 일반적인 데이터베이스 개념에 대한 강의를 듣는다.
 
-* 매년 가을 학기에 열리고 있다.
+* Andy Pavlo의 강의가 매년 가을 학기에 열리고 있다.
 * 시간이 되면 교재인 Database System Concepts도 같이 읽으면 좋을 것 같다.(본인은 읽지 않았음)
 * Intro to Database Systems
     * CMU 15-445/645 - Fall 2024
@@ -21,13 +21,13 @@
 
 * [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
 
-## 강의
+### 4. 고급 데이터베이스에 대한 강의를 듣는다.
 
-* Andy Pavlo의 강의가 거의 매년 있음
-  * https://www.cs.cmu.edu/~pavlo/
-  * ADVANCED DATABASE SYSTEMS
-    * CMU 15-721 - Spring 2024
-    * https://15721.courses.cs.cmu.edu/spring2024/
+* Andy Pavlo의 강의가 거의 매년 봄에 있는데 강의 내용은 몇년에 한번씩 바뀌는 것으로 보인다.
+* 주로 논문의 내용에 대한 요약 설명으로 이루어진다.
+* ADVANCED DATABASE SYSTEMS
+  * CMU 15-721 - Spring 2024
+  * https://15721.courses.cs.cmu.edu/spring2024/
 
 ## Book
 

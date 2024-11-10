@@ -1,4 +1,12 @@
-### CRDT
+## Editor
+
+### 1. 공부용 간단한 에디터 구현을 살펴본다.
+
+* [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/index.html)
+* 이 외에 다른 언어로 되어 있는 것도 많다.
+  * https://github.com/codecrafters-io/build-your-own-x?tab=readme-ov-file#build-your-own-text-editor
+
+## CRDT
 
 * [CRDT.tech](https://crdt.tech/)
 * [A CRDT for Rich-Text Collaboration](https://www.inkandswitch.com/peritext/)
@@ -11,13 +19,13 @@
 * [Peritext: A CRDT for Rich-Text Collaboration](https://www.inkandswitch.com/peritext/)
 * [Papyrus: rich text CRDT from 2012](https://github.com/gritzko/citrea-model/blob/master/story.md)
 
-### Yjs
+## Yjs
 
 * [Yjs Internals](https://github.com/yjs/yjs/blob/main/INTERNALS.md)
 * [Are CRDTs suitable for shared editing?](https://blog.kevinjahns.de/are-crdts-suitable-for-shared-editing/)
 * [How Yjs works from the inside out](https://www.youtube.com/watch?v=0l5XgnQ6rB4)
 
-### 프로젝트
+## 프로젝트
 
 * [kiro-editor](https://github.com/rhysd/kiro-editor)
 * [peritext](https://github.com/inkandswitch/peritext)

@@ -21,7 +21,7 @@
 
 * [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
 
-### 강의
+## 강의
 
 * Andy Pavlo의 강의가 거의 매년 있음
   * https://www.cs.cmu.edu/~pavlo/
@@ -29,7 +29,7 @@
     * CMU 15-721 - Spring 2024
     * https://15721.courses.cs.cmu.edu/spring2024/
 
-### Book
+## Book
 
 * Database Internals: A Deep Dive into How Distributed Data Systems Work
 * High Performance MySQL

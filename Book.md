@@ -61,6 +61,8 @@
 
 * 컴퓨터 구조-정량적접근방식(Computer Architecture: A Quantitative Approach)
 * Computer Systems: A Programmer's Perspective
+* Computer Architecture A Quantitative Approach
+* Computer Organization and Design
 * Parallel and Concurrent Programming in Haskell
 * The Little Schemer
 * Software Design for Flexibility
@@ -88,8 +90,6 @@
 * [Programming Languages: Application and Interpretation](https://www.plai.org/)
 * [Software Architecture: The Hard Parts](https://www.oreilly.com/library/view/software-architecture-the/9781492086888/)
 * [Essentials of Compilation](https://mitpress.mit.edu/9780262047760/essentials-of-compilation/)
-* Computer Architecture A Quantitative Approach
-* Computer Organization and Design
 * Algorithmic problem solving
 * Category Theory for Programmers
 * [Principles of Computer System Design: An Introduction](https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/pages/online-textbook/)

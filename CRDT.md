@@ -17,7 +17,8 @@
 
 ### 3. CRDT 구현에 관련된 논문을 살펴본다.
 
-* [Peritext: A CRDT for Rich-Text Collaboration](https://www.inkandswitch.com/peritext/)
+* Peritext: A CRDT for Collaborative Rich Text Editing(https://dl.acm.org/doi/10.1145/3555644)
+  * [Peritext: A CRDT for Rich-Text Collaboration](https://www.inkandswitch.com/peritext/)
 * [Collaborative Text Editing with Eg-walker: Better, Faster, Smaller](https://arxiv.org/abs/2409.14252)
 * [The Art of the Fugue: Minimizing Interleaving in Collaborative Text Editing](https://arxiv.org/abs/2305.00583)
 

@@ -15,13 +15,14 @@
 * 애플리케이션과 Loro를 어떻게 연동하는지도 살펴보면 좋다.
   * https://github.com/loro-dev/loro-prosemirror
 
-## 참고할 글
+### 3. CRDT 구현에 관련된 논문을 살펴본다.
 
-* [Matt Weidner의 블로그](https://mattweidner.com/)
 * [Peritext: A CRDT for Rich-Text Collaboration](https://www.inkandswitch.com/peritext/)
 * [Collaborative Text Editing with Eg-walker: Better, Faster, Smaller](https://arxiv.org/abs/2409.14252)
 * [The Art of the Fugue: Minimizing Interleaving in Collaborative Text Editing](https://arxiv.org/abs/2305.00583)
-* [cola: a text CRDT for real-time collaborative editing](https://nomad.foo/blog/cola)
+
+## 참고할 글
+
 * [Google Docs 같은 실시간 협업 에디터를 만드는 방법](https://hackerwins.github.io/2019-04-16/co-editor)
 
 ## 참고할 오픈 소스

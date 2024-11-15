@@ -12,6 +12,8 @@
 ### 2. CRDT를 구현한 [Loro](https://github.com/loro-dev/loro)가 어떤 기능을 가지고 있는지 살펴본다.
 
 * https://loro.dev/docs
+* 애플리케이션과 Loro를 어떻게 연동하는지도 살펴보면 좋다.
+  * https://github.com/loro-dev/loro-prosemirror
 
 ## 참고할 글
 

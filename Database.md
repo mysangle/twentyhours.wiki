@@ -30,10 +30,8 @@
 ### 5. 고급 데이터베이스에 대한 강의를 듣는다.
 
 * Andy Pavlo의 강의가 거의 매년 봄에 있는데 강의 내용은 몇년에 한번씩 바뀌는 것으로 보인다.
-* 주로 논문의 내용에 대한 요약 설명으로 이루어진다.
-* ADVANCED DATABASE SYSTEMS
-  * CMU 15-721 - Spring 2024
-  * https://15721.courses.cs.cmu.edu/spring2024/
+
+
 
 ## Book
 
@@ -43,3 +41,9 @@
 * [Database Internals: A Deep Dive into How Distributed Data Systems Work](https://www.databass.dev/)
 * [High Performance MySQL](https://www.oreilly.com/library/view/high-performance-mysql/9781492080503/)
 
+## 참고
+
+* ADVANCED DATABASE SYSTEMS
+  * CMU 15-721 - Spring 2024
+  * 매년 있는 강의 인데 2024년은 OLAP에 대한 내용이 주를 이루며 주로 논문의 내용에 대한 설명으로 이루어진다.
+  * https://15721.courses.cs.cmu.edu/spring2024/

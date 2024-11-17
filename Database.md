@@ -27,12 +27,6 @@
 * 이 외에도 많으므로 잘 아는 언어로 되어 있는 것을 찾아서 보는 것도 좋다.
   * [build-your-own-database](https://github.com/codecrafters-io/build-your-own-x?tab=readme-ov-file#build-your-own-database)
 
-### 5. 고급 데이터베이스에 대한 강의를 듣는다.
-
-* Andy Pavlo의 강의가 거의 매년 봄에 있는데 강의 내용은 몇년에 한번씩 바뀌는 것으로 보인다.
-
-
-
 ## Book
 
 * [Database System Concepts](https://db-book.com/)

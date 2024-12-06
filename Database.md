@@ -41,3 +41,7 @@
   * CMU 15-721 - Spring 2024
   * 매년 있는 강의 인데 2024년은 OLAP에 대한 내용이 주를 이루며 주로 논문의 내용에 대한 설명으로 이루어진다.
   * https://15721.courses.cs.cmu.edu/spring2024/
+* LSM tree관련 간단한 구현
+  * High-performance distributed key-value store with a log-structured merge tree implementation written in pure Go
+  * LSM tree 관련 참고할 만한 문서도 README에 있음
+  * https://github.com/tferdous17/genesis

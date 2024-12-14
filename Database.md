@@ -32,6 +32,7 @@
 * [Database System Concepts](https://db-book.com/)
 * [데이터 중심 애플리케이션 설계](https://www.yes24.com/Product/Goods/59566585)
 * [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
+* [SQLite Database System Design and Implementation](https://books.google.fi/books/?id=yWzwCwAAQBAJ&redir_esc=y)
 * [Database Internals: A Deep Dive into How Distributed Data Systems Work](https://www.databass.dev/)
 * [High Performance MySQL](https://www.oreilly.com/library/view/high-performance-mysql/9781492080503/)
 

@@ -13,9 +13,11 @@
   * WebGPU를 지원하는 웹 브라우져에서 확인해가면서 공부해 볼 수 있다.
   * [WebGPU Unleashed: A Practical Tutorial](https://shi-yan.github.io/webgpuunleashed/)
 
-## 참고할 만한 글
+## 참고할 만한 내용
 
 * [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)
+* [LadyBird](https://github.com/LadybirdBrowser/ladybird)를 만들고 있는 Andreas Kling이 브라우져 개발 과정을 보여주는 유튜브
+  * https://www.youtube.com/playlist?list=PLMOpZvQB55be0Nfytz9q2KC_drvoKtkpS
 
 ## 참고를 위한 오픈 소스
 

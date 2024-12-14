@@ -56,6 +56,7 @@
 - [ ] [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
 - [x] Database Internals: A Deep Dive into How Distributed Data Systems Work
 - [x] [혼자 공부하는 머신러닝+딥러닝](https://www.yes24.com/Product/Goods/96024871)
+- [x] [밑바닥부터 시작하는 딥러닝](https://www.yes24.com/Product/Goods/34970929)
 
 ### 읽을 책
 

@@ -46,6 +46,8 @@
   * High-performance distributed key-value store with a log-structured merge tree implementation written in pure Go
   * LSM tree 관련 참고할 만한 문서도 README에 있음
   * https://github.com/tferdous17/genesis
+* Raft를 Go로 구현해보는 시리즈
+  * https://eli.thegreenplace.net/2020/implementing-raft-part-0-introduction/
 * Limbo
   * Limbo is a work-in-progress, in-process OLTP database management system, compatible with SQLite.
   * https://github.com/tursodatabase/limbo

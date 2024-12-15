@@ -48,6 +48,7 @@
   * https://github.com/tferdous17/genesis
 * Raft를 Go로 구현해보는 시리즈
   * https://eli.thegreenplace.net/2020/implementing-raft-part-0-introduction/
+  * https://github.com/eliben/raft
 * Limbo
   * Limbo is a work-in-progress, in-process OLTP database management system, compatible with SQLite.
   * https://github.com/tursodatabase/limbo

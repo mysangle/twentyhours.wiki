@@ -4,7 +4,7 @@
 
 * [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/index.html)
   * C로 되어 있다.
-  * 이의 Rust 버전: https://www.flenker.blog/hecto/
+  * Rust 버전: https://www.flenker.blog/hecto/
 * 이 외에 다른 언어로 되어 있는 것도 많다.
   * https://github.com/codecrafters-io/build-your-own-x?tab=readme-ov-file#build-your-own-text-editor
 

@@ -1,10 +1,19 @@
 ## Editor
 
-### 1. 공부용 간단한 에디터 구현을 살펴본다.
+### 1. 간단한 에디터 구현을 살펴본다.
 
 * [Build Your Own Text Editor](https://viewsourcecode.org/snaptoken/kilo/index.html)
+  * C로 되어 있다.
+  * 이의 Rust 버전: https://www.flenker.blog/hecto/
 * 이 외에 다른 언어로 되어 있는 것도 많다.
   * https://github.com/codecrafters-io/build-your-own-x?tab=readme-ov-file#build-your-own-text-editor
+
+### 2. 간단한 구현의 소스를 참고한다.
+
+* [Kiro](https://github.com/rhysd/kiro-editor)
+  * A terminal UTF-8 text editor written in Rust
+* [Zee](https://github.com/zee-editor/zee)
+  * A modern text editor for the terminal written in Rust
 
 ## CRDT
 

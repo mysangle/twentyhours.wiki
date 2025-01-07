@@ -54,4 +54,4 @@
   * https://github.com/tursodatabase/limbo
 * [Crafting Interfreters](https://craftinginterpreters.com/)
   * 인터프리터에 대해 공부 해볼 수 있는 책
-  * 책의 2부에서 바이트코드에 대해 공부 할 수 있다.
+  * 책의 3부에서 바이트코드에 대해 공부 할 수 있다.

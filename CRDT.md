@@ -25,6 +25,7 @@
 ## 참고할 글
 
 * [Google Docs 같은 실시간 협업 에디터를 만드는 방법](https://hackerwins.github.io/2019-04-16/co-editor)
+* [Beelay - A new sync protocol for Automerge](https://github.com/automerge/beelay/blob/main/docs/protocol.md)
 
 ## 참고할 오픈 소스
 

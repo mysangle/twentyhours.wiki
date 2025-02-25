@@ -14,7 +14,7 @@
 * MIT의 강의를 듣는다.
   * 이 강의도 매년 봄에 열린다.
   * Distributed Systems
-    * MIT 6.5840 - Spring 2024
+    * MIT 6.5840 - Spring 2025
     * https://pdos.csail.mit.edu/6.824/index.html
 
 ### 3. PostgreSQL의 구현이 어떻게 되어 있는지 확인한다.

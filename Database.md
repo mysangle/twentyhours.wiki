@@ -57,3 +57,6 @@
   * 책의 3부에서 바이트코드에 대해 공부 할 수 있다.
 * [Make A Language](https://lunacookies.github.io/lang/)
   * A series about making a programming language called [Eldiro](https://github.com/lunacookies/eldiro) using the [Rust](https://rust-lang.org/) programming language
+* [The Art of Problem-Solving in Software Engineering:How to Make MySQL Better](https://github.com/enhancedformysql/The-Art-of-Problem-Solving-in-Software-Engineering_How-to-Make-MySQL-Better)
+  * The Art of Problem-Solving in Software Engineering: How to Make MySQL Better
+

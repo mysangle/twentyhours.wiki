@@ -28,7 +28,6 @@
     - https://ocw.mit.edu/courses/res-6-004-principles-of-computer-system-design-an-introduction-spring-2009/pages/online-textbook/
     - 9.1.5, 9.1.6, 9.5.2, 9.5.3, 9.6.3
 7. Lecture 12. Spanner: Google’s Globally-Distributed Database
-  - spanner.pdf
   - 네이버 글: [글로벌 분산 데이터베이스 Spanner](https://d2.naver.com/helloworld/216593)
 8. Lecture 13. No compromises: distributed transactions with consistency, availability, and performance
 9. Lecture 14. Chardonnay: Fast and General Datacenter Transactions for On-Disk Databases

@@ -38,6 +38,12 @@
 * [The Art of Problem-Solving in Software Engineering:How to Make MySQL Better](https://github.com/enhancedformysql/The-Art-of-Problem-Solving-in-Software-Engineering_How-to-Make-MySQL-Better?tab=readme-ov-file)
 * [High Performance MySQL](https://www.oreilly.com/library/view/high-performance-mysql/9781492080503/)
 
+## Blog Articles
+
+- [x] [30 years of PostgreSQL buffer manager locking design evolution](https://medium.com/@dichenldc/30-years-of-postgresql-buffer-manager-locking-design-evolution-e6e861d7072f)
+- [ ] [Plan Representation: #1 Lesson Learned from Building an Optimizer](https://www.skyzh.dev/blog/2025-02-06-optimizer-lesson-01/)
+- [x] [Faster interpreters in Go: Catching up with C++](https://planetscale.com/blog/faster-interpreters-in-go-catching-up-with-cpp)
+
 ## 참고
 
 * ADVANCED DATABASE SYSTEMS

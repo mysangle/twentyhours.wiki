@@ -37,6 +37,11 @@
 * [SQLite Database System Design and Implementation](https://books.google.fi/books/?id=yWzwCwAAQBAJ&redir_esc=y)
 * [The Art of Problem-Solving in Software Engineering:How to Make MySQL Better](https://github.com/enhancedformysql/The-Art-of-Problem-Solving-in-Software-Engineering_How-to-Make-MySQL-Better?tab=readme-ov-file)
 * [High Performance MySQL](https://www.oreilly.com/library/view/high-performance-mysql/9781492080503/)
+* [Crafting Interpreters](https://craftinginterpreters.com/)
+  * 인터프리터에 대해 공부 해볼 수 있는 책
+  * 책의 3부에서 바이트코드에 대해 공부 할 수 있다.
+* [Make A Language](https://lunacookies.github.io/lang/)
+  * A series about making a programming language called [Eldiro](https://github.com/lunacookies/eldiro) using the [Rust](https://rust-lang.org/) programming language
 
 ## Articles
 
@@ -62,11 +67,5 @@
 * Limbo
   * Limbo is a work-in-progress, in-process OLTP database management system, compatible with SQLite.
   * https://github.com/tursodatabase/limbo
-* [Crafting Interpreters](https://craftinginterpreters.com/)
-  * 인터프리터에 대해 공부 해볼 수 있는 책
-  * 책의 3부에서 바이트코드에 대해 공부 할 수 있다.
-* [Make A Language](https://lunacookies.github.io/lang/)
-  * A series about making a programming language called [Eldiro](https://github.com/lunacookies/eldiro) using the [Rust](https://rust-lang.org/) programming language
-* [The Art of Problem-Solving in Software Engineering:How to Make MySQL Better](https://github.com/enhancedformysql/The-Art-of-Problem-Solving-in-Software-Engineering_How-to-Make-MySQL-Better)
-  * The Art of Problem-Solving in Software Engineering: How to Make MySQL Better
+
 

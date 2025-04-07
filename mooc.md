@@ -1,6 +1,6 @@
 # MOOC
 
-### [Spring 2025 - Special Topics in Database Systems: Query Optimization (15-799)](https://15799.courses.cs.cmu.edu/spring2025/)
+### [2025 Spring - Special Topics in Database Systems: Query Optimization (15-799)](https://15799.courses.cs.cmu.edu/spring2025/)
 
 1. Lecture 01: Intro to Query Optimization
     - Extensible Query Optimizers in Practice(Chapter 1)
@@ -15,7 +15,7 @@
 6. Lecture 06: Transformations
     - Extensible Query Optimizers in Practice(Chapter 4)
 
-### [Spring 2025 - 6.5840: Distributed Systems](https://pdos.csail.mit.edu/6.824/schedule.html)
+### [2025 Spring - 6.5840: Distributed Systems](https://pdos.csail.mit.edu/6.824/schedule.html)
 
 1. Lecture 01. MapReduce: Simplified Data Processing on Large Clusters
     - 번역: https://johngrib.github.io/wiki/clipping/mapreduce/
@@ -33,7 +33,7 @@
 8. Lecture 13. No compromises: distributed transactions with consistency, availability, and performance
 9. Lecture 14. Chardonnay: Fast and General Datacenter Transactions for On-Disk Databases
 
-### [Spring 2025 - CS 523: Advanced Operating Systems](https://cs523-uiuc.github.io/spring25/)
+### [2025 Spring - CS 523: Advanced Operating Systems](https://cs523-uiuc.github.io/spring25/)
 
 1. The Structure of the "THE"-MultiprogrammingSystem. Edsger W. Dijkstra
 

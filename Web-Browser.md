@@ -13,6 +13,22 @@
   * WebGPU를 지원하는 웹 브라우져에서 확인해가면서 공부해 볼 수 있다.
   * [WebGPU Unleashed: A Practical Tutorial](https://shi-yan.github.io/webgpuunleashed/)
 
+## Garbage Collection
+
+* [The Garbage Collection Handbook](https://gchandbook.org/)
+* [A Unified Theory of Garbage Collection](https://courses.cs.washington.edu/courses/cse590p/05au/p50-bacon.pdf)
+
+- [ ] [Designing a GC in Rust](https://manishearth.github.io/blog/2015/09/01/designing-a-gc-in-rust/)
+- [ ] [GC and Rust Part 0: Garbage Collection Background](https://blog.pnkfx.org/blog/2015/10/27/gc-and-rust-part-0-how-does-gc-work/)
+- [ ] [A Tour of Safe Tracing GC Designs in Rust](https://manishearth.github.io/blog/2021/04/05/a-tour-of-safe-tracing-gc-designs-in-rust/)
+- [ ] [GC Support in Rust: API Design](https://manishearth.github.io/blog/2016/08/18/gc-support-in-rust-api-design/)
+- [ ] [Shifgrethor I: Garbage collection as a Rust library](https://without.boats/blog/shifgrethor-i/)
+- [ ] [Piccolo - A Stackless Lua Interpreter](https://kyju.org/blog/piccolo-a-stackless-lua-interpreter/)
+- [ ] [I built a garbage collector for a language that doesn't need one](https://claytonwramsey.com/blog/dumpster/)
+- [ ] [Understanding Garbage Collection in JavaScriptCore From Scratch](https://webkit.org/blog/12967/understanding-gc-in-jsc-from-scratch/)
+- [ ] [JavaScript: Servo’s only garbage collector](https://research.mozilla.org/2014/08/26/javascript-servos-only-garbage-collector/)
+- [ ] [Land ahoy: leaving the Sea of Nodes](https://v8.dev/blog/leaving-the-sea-of-nodes)
+
 ## 참고할 만한 내용
 
 * [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)

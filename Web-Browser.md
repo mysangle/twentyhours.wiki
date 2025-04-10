@@ -56,4 +56,4 @@
   * https://github.com/boa-dev/boa
 * Nova
   * a JavaScript and WebAssembly engine written in Rust
-  * https://github.com/trynova/nova?tab=readme-ov-file
+  * https://github.com/trynova/nova

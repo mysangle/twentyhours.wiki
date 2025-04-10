@@ -30,7 +30,7 @@
 - [ ] [Land ahoy: leaving the Sea of Nodes](https://v8.dev/blog/leaving-the-sea-of-nodes)
 - [ ] [Guide to Nova's garbage collector](https://trynova.dev/blog/guide-to-nova-gc)
 
-## 참고할 만한 내용
+## 참고할 만한 글
 
 * [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)
 * [LadyBird](https://github.com/LadybirdBrowser/ladybird)를 만들고 있는 Andreas Kling이 브라우져 개발 과정을 보여주는 유튜브 영상

@@ -28,6 +28,7 @@
 - [ ] [Understanding Garbage Collection in JavaScriptCore From Scratch](https://webkit.org/blog/12967/understanding-gc-in-jsc-from-scratch/)
 - [ ] [JavaScript: Servo’s only garbage collector](https://research.mozilla.org/2014/08/26/javascript-servos-only-garbage-collector/)
 - [ ] [Land ahoy: leaving the Sea of Nodes](https://v8.dev/blog/leaving-the-sea-of-nodes)
+- [ ] [Guide to Nova's garbage collector](https://trynova.dev/blog/guide-to-nova-gc)
 
 ## 참고할 만한 내용
 

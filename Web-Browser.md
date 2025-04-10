@@ -36,6 +36,7 @@
   * https://www.youtube.com/playlist?list=PLMOpZvQB55be0Nfytz9q2KC_drvoKtkpS
 * [렌더링 성능 개선(1) — 렌더링 과정 이해하기](https://so-so.dev/web/browser-rendering-process/)
 * [Internals of Nova Part 1 - Sugar, spice, and everything nice...](https://trynova.dev/blog/internals-of-nova-part-1)
+* [Better typography with text-wrap pretty](https://webkit.org/blog/16547/better-typography-with-text-wrap-pretty/)
 
 ## 참고를 위한 오픈 소스
 

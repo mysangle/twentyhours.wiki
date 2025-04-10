@@ -7,11 +7,11 @@
 
 ### 2. 웹 브라우져의 UI를 WebGPU로 구현하기 위해 다음의 내용을 공부한다.
 
-* WebGPU의 rust 구현인 wgpu 사용법을 설명한다.
-  * [Learn Wgpu](https://sotrh.github.io/learn-wgpu/#what-is-wgpu)
-* WebGPU의 일반적인 내용에 대한 설명 문서
+* [Learn Wgpu](https://sotrh.github.io/learn-wgpu/#what-is-wgpu)
+  * WebGPU의 rust 구현인 wgpu 사용법을 설명한다.
+* [WebGPU Unleashed: A Practical Tutorial](https://shi-yan.github.io/webgpuunleashed/)
+  * WebGPU의 일반적인 내용에 대한 설명 문서
   * WebGPU를 지원하는 웹 브라우져에서 확인해가면서 공부해 볼 수 있다.
-  * [WebGPU Unleashed: A Practical Tutorial](https://shi-yan.github.io/webgpuunleashed/)
 
 ## Garbage Collection
 

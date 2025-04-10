@@ -3,7 +3,7 @@
 ### 1. 일반적인 데이터베이스 개념에 대한 강의를 듣는다.
 
 * Andy Pavlo의 강의가 매년 가을 학기에 열리고 있다.
-* 시간이 되면 교재인 [Database System Concepts](https://db-book.com/)도 같이 읽으면 좋을 것 같다.(본인은 읽지 않았음)
+* 시간이 되면 교재인 [Database System Concepts](https://db-book.com/)도 같이 읽으면 좋을 것 같다.
 * Intro to Database Systems
     * CMU 15-445/645 - Fall 2024
     * https://15445.courses.cs.cmu.edu/fall2024/
@@ -19,6 +19,7 @@
 
 ### 3. PostgreSQL의 구현이 어떻게 되어 있는지 확인한다.
 
+* [The Internals of PostgreSQL](https://www.interdb.jp/pg/)
 * [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
 
 ### 4. 간단하게 데이터베이스를 만들어보는 오픈 소스들을 따라서 구현해본다.
@@ -29,11 +30,7 @@
 
 ## Book
 
-* [Database System Concepts](https://db-book.com/)
-* [데이터 중심 애플리케이션 설계](https://www.yes24.com/Product/Goods/59566585)
 * [Database Internals: A Deep Dive into How Distributed Data Systems Work](https://www.databass.dev/)
-* [The Internals of PostgreSQL](https://www.interdb.jp/pg/)
-* [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
 * [SQLite Database System Design and Implementation](https://books.google.fi/books/?id=yWzwCwAAQBAJ&redir_esc=y)
 * [The Art of Problem-Solving in Software Engineering:How to Make MySQL Better](https://github.com/enhancedformysql/The-Art-of-Problem-Solving-in-Software-Engineering_How-to-Make-MySQL-Better?tab=readme-ov-file)
 * [High Performance MySQL](https://www.oreilly.com/library/view/high-performance-mysql/9781492080503/)

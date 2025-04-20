@@ -31,6 +31,7 @@
   - 네이버 글: [글로벌 분산 데이터베이스 Spanner](https://d2.naver.com/helloworld/216593)
 8. Lecture 13. No compromises: distributed transactions with consistency, availability, and performance
 9. Lecture 14. Chardonnay: Fast and General Datacenter Transactions for On-Disk Databases
+10. Lecture 15. Grove: a Separation-Logic Library for Verifying Distributed Systems
 
 ### [2025 Spring - CS 523: Advanced Operating Systems](https://cs523-uiuc.github.io/spring25/)
 

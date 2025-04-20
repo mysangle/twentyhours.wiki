@@ -66,5 +66,7 @@
 * Limbo
   * Limbo is a work-in-progress, in-process OLTP database management system, compatible with SQLite.
   * https://github.com/tursodatabase/limbo
+* SQLite File Format Viewer
+  * https://sqlite-internal.pages.dev/
 
 

@@ -50,6 +50,7 @@
 * [x] [Torn Write Detection and Protection](https://transactional.blog/blog/2025-torn-writes)
 * [ ] [Decomposing Transactional Systems](https://transactional.blog/blog/2025-decomposing-transactional-systems)
 * [ ] [Virtual Tables in SQLite with Go](https://misfra.me/2025/virtual-tables-in-sqlite-with-go/)
+* [ ] [What Really Happens When You Drop a Column in Postgres](https://www.thenile.dev/blog/drop-column)
 
 ## 참고
 

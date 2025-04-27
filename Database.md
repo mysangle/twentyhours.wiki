@@ -19,8 +19,8 @@
 
 ### 3. PostgreSQL의 구현이 어떻게 되어 있는지 확인한다.
 
-* [The Internals of PostgreSQL](https://www.interdb.jp/pg/)
-* [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
+* [ ] [The Internals of PostgreSQL](https://www.interdb.jp/pg/)
+* [ ] [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
 
 ### 4. 간단하게 데이터베이스를 만들어보는 오픈 소스들을 따라서 구현해본다.
 

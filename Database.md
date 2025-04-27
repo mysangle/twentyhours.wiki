@@ -37,7 +37,7 @@
 * [x] [Crafting Interpreters](https://craftinginterpreters.com/)
   * 인터프리터에 대해 공부 해볼 수 있는 책
   * 책의 3부에서 바이트코드에 대해 공부 할 수 있다.
-* [Make A Language](https://lunacookies.github.io/lang/)
+* [x] [Make A Language](https://lunacookies.github.io/lang/)
   * A series about making a programming language called [Eldiro](https://github.com/lunacookies/eldiro) using the [Rust](https://rust-lang.org/) programming language
 
 ## Articles

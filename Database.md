@@ -4,14 +4,14 @@
 
 * Andy Pavlo의 강의가 매년 가을 학기에 열리고 있다.
 * 시간이 되면 교재인 [Database System Concepts](https://db-book.com/)도 같이 읽으면 좋을 것 같다.
-* Intro to Database Systems
+* [x] Intro to Database Systems
     * CMU 15-445/645 - Fall 2024
     * https://15445.courses.cs.cmu.edu/fall2024/
 
 ### 2. 분산 환경에 대한 공부를 한다.
 
-* [데이터 중심 애플리케이션 설계](https://www.yes24.com/Product/Goods/59566585)를 읽어서 기본 개념을 읽힌다.
-* MIT의 강의를 듣는다.
+* [x] [데이터 중심 애플리케이션 설계](https://www.yes24.com/Product/Goods/59566585)를 읽어서 기본 개념을 읽힌다.
+* [x] MIT의 강의를 듣는다.
   * 이 강의도 매년 봄에 열린다.
   * Distributed Systems
     * MIT 6.5840 - Spring 2025
@@ -24,17 +24,17 @@
 
 ### 4. 간단하게 데이터베이스를 만들어보는 오픈 소스들을 따라서 구현해본다.
 
-* [Build Your Own Database From Scratch in Go](https://build-your-own.org/database/)
+* [x] [Build Your Own Database From Scratch in Go](https://build-your-own.org/database/)
 * 이 외에도 많으므로 잘 아는 언어로 되어 있는 것을 찾아서 보는 것도 좋다.
   * [build-your-own-database](https://github.com/codecrafters-io/build-your-own-x?tab=readme-ov-file#build-your-own-database)
 
 ## Book
 
-* [Database Internals: A Deep Dive into How Distributed Data Systems Work](https://www.databass.dev/)
+* [x] [Database Internals: A Deep Dive into How Distributed Data Systems Work](https://www.databass.dev/)
 * [SQLite Database System Design and Implementation](https://books.google.fi/books/?id=yWzwCwAAQBAJ&redir_esc=y)
 * [The Art of Problem-Solving in Software Engineering:How to Make MySQL Better](https://github.com/enhancedformysql/The-Art-of-Problem-Solving-in-Software-Engineering_How-to-Make-MySQL-Better?tab=readme-ov-file)
 * [High Performance MySQL](https://www.oreilly.com/library/view/high-performance-mysql/9781492080503/)
-* [Crafting Interpreters](https://craftinginterpreters.com/)
+* [x] [Crafting Interpreters](https://craftinginterpreters.com/)
   * 인터프리터에 대해 공부 해볼 수 있는 책
   * 책의 3부에서 바이트코드에 대해 공부 할 수 있다.
 * [Make A Language](https://lunacookies.github.io/lang/)

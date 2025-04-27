@@ -17,16 +17,22 @@
     * MIT 6.5840 - Spring 2025
     * https://pdos.csail.mit.edu/6.824/index.html
 
-### 3. PostgreSQL의 구현이 어떻게 되어 있는지 확인한다.
-
-* [ ] [The Internals of PostgreSQL](https://www.interdb.jp/pg/)
-* [ ] [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
-
-### 4. 간단하게 데이터베이스를 만들어보는 오픈 소스들을 따라서 구현해본다.
+### 3. 간단하게 데이터베이스를 만들어보는 오픈 소스들을 따라서 구현해본다.
 
 * [x] [Build Your Own Database From Scratch in Go](https://build-your-own.org/database/)
 * 이 외에도 많으므로 잘 아는 언어로 되어 있는 것을 찾아서 보는 것도 좋다.
   * [build-your-own-database](https://github.com/codecrafters-io/build-your-own-x?tab=readme-ov-file#build-your-own-database)
+
+### 4. PostgreSQL의 구현이 어떻게 되어 있는지 확인한다.
+
+* [ ] [The Internals of PostgreSQL](https://www.interdb.jp/pg/)
+* [ ] [PostgreSQL 14 Internals](https://postgrespro.com/community/books/internals)
+
+### 5. Sqlite의 파일 구조가 어떻게 되어 있는지 알아본다.
+
+* SQLite File Format Viewer
+  * https://sqlite-internal.pages.dev/
+  * Sqlite 사용시 만들어지는 db 파일을 넣어주면 파일 구조를 알려준다!
 
 ## Book
 
@@ -68,7 +74,3 @@
 * Limbo
   * Limbo is a work-in-progress, in-process OLTP database management system, compatible with SQLite.
   * https://github.com/tursodatabase/limbo
-* SQLite File Format Viewer
-  * https://sqlite-internal.pages.dev/
-
-

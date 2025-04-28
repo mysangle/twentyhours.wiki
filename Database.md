@@ -54,7 +54,7 @@
 * [x] [SQLite: Past, Present, and Future](https://news.hada.io/topic?id=7327)
 * [ ] [Citus: Distributed PostgreSQL for Data-Intensive Applications](https://dl.acm.org/doi/pdf/10.1145/3448016.3457551)
 * [x] [Torn Write Detection and Protection](https://transactional.blog/blog/2025-torn-writes)
-* [ ] [Decomposing Transactional Systems](https://transactional.blog/blog/2025-decomposing-transactional-systems)
+* [x] [Decomposing Transactional Systems](https://transactional.blog/blog/2025-decomposing-transactional-systems)
 * [ ] [Virtual Tables in SQLite with Go](https://misfra.me/2025/virtual-tables-in-sqlite-with-go/)
 * [ ] [What Really Happens When You Drop a Column in Postgres](https://www.thenile.dev/blog/drop-column)
 

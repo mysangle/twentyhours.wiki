@@ -3,7 +3,7 @@
 ### 1. 일반적인 데이터베이스 개념에 대한 강의를 듣는다.
 
 * Andy Pavlo의 강의가 매년 가을 학기에 열리고 있다.
-* 시간이 되면 교재인 [Database System Concepts](https://db-book.com/)도 같이 읽으면 좋을 것 같다.
+* 교재인 [Database System Concepts](https://db-book.com/)도 같이 읽기.
 * [x] Intro to Database Systems
     * CMU 15-445/645 - Fall 2024
     * https://15445.courses.cs.cmu.edu/fall2024/

@@ -29,6 +29,7 @@
 - [ ] [JavaScript: Servo’s only garbage collector](https://research.mozilla.org/2014/08/26/javascript-servos-only-garbage-collector/)
 - [ ] [Land ahoy: leaving the Sea of Nodes](https://v8.dev/blog/leaving-the-sea-of-nodes)
 - [ ] [Guide to Nova's garbage collector](https://trynova.dev/blog/guide-to-nova-gc)
+- [ ] [Biased reference counting: minimizing atomic operations in garbage collection](https://dl.acm.org/doi/10.1145/3243176.3243195)
 
 ## 참고할 만한 글
 

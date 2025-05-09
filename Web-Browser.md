@@ -15,8 +15,9 @@
 
 ## Garbage Collection
 
-* [The Garbage Collection Handbook](https://gchandbook.org/)
-* [A Unified Theory of Garbage Collection](https://courses.cs.washington.edu/courses/cse590p/05au/p50-bacon.pdf)
+* [ ] [The Garbage Collection Handbook](https://gchandbook.org/)
+* [ ] [A Unified Theory of Garbage Collection](https://courses.cs.washington.edu/courses/cse590p/05au/p50-bacon.pdf)
+* [ ] [Biased reference counting: minimizing atomic operations in garbage collection](https://dl.acm.org/doi/10.1145/3243176.3243195)
 
 - [ ] [Designing a GC in Rust](https://manishearth.github.io/blog/2015/09/01/designing-a-gc-in-rust/)
 - [ ] [GC and Rust Part 0: Garbage Collection Background](https://blog.pnkfx.org/blog/2015/10/27/gc-and-rust-part-0-how-does-gc-work/)
@@ -29,7 +30,6 @@
 - [ ] [JavaScript: Servo’s only garbage collector](https://research.mozilla.org/2014/08/26/javascript-servos-only-garbage-collector/)
 - [ ] [Land ahoy: leaving the Sea of Nodes](https://v8.dev/blog/leaving-the-sea-of-nodes)
 - [ ] [Guide to Nova's garbage collector](https://trynova.dev/blog/guide-to-nova-gc)
-- [ ] [Biased reference counting: minimizing atomic operations in garbage collection](https://dl.acm.org/doi/10.1145/3243176.3243195)
 
 ## 참고할 만한 글
 

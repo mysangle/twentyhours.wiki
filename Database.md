@@ -37,9 +37,9 @@
 ## Book
 
 * [x] [Database Internals: A Deep Dive into How Distributed Data Systems Work](https://www.databass.dev/)
-* [SQLite Database System Design and Implementation](https://books.google.fi/books/?id=yWzwCwAAQBAJ&redir_esc=y)
-* [The Art of Problem-Solving in Software Engineering:How to Make MySQL Better](https://github.com/enhancedformysql/The-Art-of-Problem-Solving-in-Software-Engineering_How-to-Make-MySQL-Better?tab=readme-ov-file)
-* [High Performance MySQL](https://www.oreilly.com/library/view/high-performance-mysql/9781492080503/)
+* [ ] [SQLite Database System Design and Implementation](https://books.google.fi/books/?id=yWzwCwAAQBAJ&redir_esc=y)
+* [ ] [The Art of Problem-Solving in Software Engineering:How to Make MySQL Better](https://github.com/enhancedformysql/The-Art-of-Problem-Solving-in-Software-Engineering_How-to-Make-MySQL-Better?tab=readme-ov-file)
+* [ ] [High Performance MySQL](https://www.oreilly.com/library/view/high-performance-mysql/9781492080503/)
 * [x] [Crafting Interpreters](https://craftinginterpreters.com/)
   * 인터프리터에 대해 공부 해볼 수 있는 책
   * 책의 3부에서 바이트코드에 대해 공부 할 수 있다.

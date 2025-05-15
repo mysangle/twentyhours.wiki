@@ -39,7 +39,6 @@
 * [ ] [Better typography with text-wrap pretty](https://webkit.org/blog/16547/better-typography-with-text-wrap-pretty/)
   * https://news.hada.io/topic?id=20237
 * [ ] [A Python Interpreter Written in Python](https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html)
-  * 번역 : https://kimeuichan.github.io/posts/python-interpreter/
 
 
 ## 참고 영상

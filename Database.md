@@ -48,17 +48,19 @@
 
 ## Articles
 
+* [ ] [A Survey of B-Tree Locking Techniques](https://15721.courses.cs.cmu.edu/spring2016/papers/a16-graefe.pdf)
+* [ ] [Citus: Distributed PostgreSQL for Data-Intensive Applications](https://dl.acm.org/doi/pdf/10.1145/3448016.3457551)
+* [ ] [Calvin: Fast Distributed Transactions for Partitioned Database Systems](https://cs.yale.edu/homes/thomson/publications/calvin-sigmod12.pdf)
+* [x] [SQLite: Past, Present, and Future](https://news.hada.io/topic?id=7327)
+
 * [x] [30 years of PostgreSQL buffer manager locking design evolution](https://medium.com/@dichenldc/30-years-of-postgresql-buffer-manager-locking-design-evolution-e6e861d7072f)
 * [ ] [Plan Representation: #1 Lesson Learned from Building an Optimizer](https://www.skyzh.dev/blog/2025-02-06-optimizer-lesson-01/)
 * [x] [Faster interpreters in Go: Catching up with C++](https://planetscale.com/blog/faster-interpreters-in-go-catching-up-with-cpp)
-* [x] [SQLite: Past, Present, and Future](https://news.hada.io/topic?id=7327)
-* [ ] [A Survey of B-Tree Locking Techniques](https://15721.courses.cs.cmu.edu/spring2016/papers/a16-graefe.pdf)
-* [ ] [Citus: Distributed PostgreSQL for Data-Intensive Applications](https://dl.acm.org/doi/pdf/10.1145/3448016.3457551)
 * [x] [Torn Write Detection and Protection](https://transactional.blog/blog/2025-torn-writes)
 * [x] [Decomposing Transactional Systems](https://transactional.blog/blog/2025-decomposing-transactional-systems)
 * [ ] [Virtual Tables in SQLite with Go](https://misfra.me/2025/virtual-tables-in-sqlite-with-go/)
 * [ ] [What Really Happens When You Drop a Column in Postgres](https://www.thenile.dev/blog/drop-column)
-* [ ] [Calvin: Fast Distributed Transactions for Partitioned Database Systems](https://cs.yale.edu/homes/thomson/publications/calvin-sigmod12.pdf)
+
 
 ## 참고
 

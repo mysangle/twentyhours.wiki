@@ -40,6 +40,7 @@
 * [Internals of Nova Part 1 - Sugar, spice, and everything nice...](https://trynova.dev/blog/internals-of-nova-part-1)
 * [Better typography with text-wrap pretty](https://webkit.org/blog/16547/better-typography-with-text-wrap-pretty/)
   * https://news.hada.io/topic?id=20237
+* [ ] [A Python Interpreter Written in Python](https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html)
 
 ## 참고를 위한 오픈 소스
 

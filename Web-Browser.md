@@ -29,7 +29,7 @@
 * [ ] [JavaScript: Servo’s only garbage collector](https://research.mozilla.org/2014/08/26/javascript-servos-only-garbage-collector/)
 * [ ] [Land ahoy: leaving the Sea of Nodes](https://v8.dev/blog/leaving-the-sea-of-nodes)
 * [ ] [Guide to Nova's garbage collector](https://trynova.dev/blog/guide-to-nova-gc)
-* [ ] [a simple semi-space collector](https://wingolog.org/archives/2022/12/10/a-simple-semi-space-collector)
+* [x] [a simple semi-space collector](https://wingolog.org/archives/2022/12/10/a-simple-semi-space-collector)
 
 ## 참고할 만한 글
 
@@ -39,7 +39,6 @@
 * [ ] [Better typography with text-wrap pretty](https://webkit.org/blog/16547/better-typography-with-text-wrap-pretty/)
   * https://news.hada.io/topic?id=20237
 * [x] [A Python Interpreter Written in Python](https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html)
-
 
 ## 참고 영상
 

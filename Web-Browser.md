@@ -39,6 +39,7 @@
 * [ ] [Better typography with text-wrap pretty](https://webkit.org/blog/16547/better-typography-with-text-wrap-pretty/)
   * https://news.hada.io/topic?id=20237
 * [x] [A Python Interpreter Written in Python](https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html)
+* [ ] [Recursive descent parsing에 대한 설명 series](https://eli.thegreenplace.net/tag/recursive-descent-parsing)
 
 ## 참고 영상
 

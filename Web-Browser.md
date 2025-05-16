@@ -40,6 +40,8 @@
   * https://news.hada.io/topic?id=20237
 * [x] [A Python Interpreter Written in Python](https://aosabook.org/en/500L/a-python-interpreter-written-in-python.html)
 * [ ] [Recursive descent parsing에 대한 설명 series](https://eli.thegreenplace.net/tag/recursive-descent-parsing)
+  * [x] [Recursive descent, LL and predictive parsers](https://eli.thegreenplace.net/2008/09/26/recursive-descent-ll-and-predictive-parsers)
+  * [x] [Some problems of recursive descent parsers](https://eli.thegreenplace.net/2009/03/14/some-problems-of-recursive-descent-parsers)
 
 ## 참고 영상
 

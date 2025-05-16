@@ -30,6 +30,7 @@
 - [ ] [JavaScript: Servo’s only garbage collector](https://research.mozilla.org/2014/08/26/javascript-servos-only-garbage-collector/)
 - [ ] [Land ahoy: leaving the Sea of Nodes](https://v8.dev/blog/leaving-the-sea-of-nodes)
 - [ ] [Guide to Nova's garbage collector](https://trynova.dev/blog/guide-to-nova-gc)
+* [ ] [a simple semi-space collector]([llector](https://wingolog.org/archives/2022/12/10/a-simple-semi-space-collector))
 
 ## 참고할 만한 글
 

@@ -33,8 +33,8 @@
 
 ## 참고할 만한 글
 
-* [ ] [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)
-* [ ] [렌더링 성능 개선(1) — 렌더링 과정 이해하기](https://so-so.dev/web/browser-rendering-process/)
+* [x] [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)
+* [x] [렌더링 성능 개선(1) — 렌더링 과정 이해하기](https://so-so.dev/web/browser-rendering-process/)
 * [ ] [Internals of Nova Part 1 - Sugar, spice, and everything nice...](https://trynova.dev/blog/internals-of-nova-part-1)
 * [ ] [Better typography with text-wrap pretty](https://webkit.org/blog/16547/better-typography-with-text-wrap-pretty/)
   * https://news.hada.io/topic?id=20237

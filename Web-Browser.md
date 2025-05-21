@@ -48,7 +48,7 @@
 * [x] [Parsing Expressions by Recursive Descent](https://www.engr.mun.ca/~theo/Misc/exp_parsing.htm)
 * [ ] [Simple but Powerful Pratt Parsing](https://matklad.github.io/2020/04/13/simple-but-powerful-pratt-parsing.html)
 * [ ] [Implementing Regular Expressions](https://swtch.com/~rsc/regexp/)
-  * [ ] [Regular Expression Matching: the Virtual Machine Approach](https://swtch.com/~rsc/regexp/regexp2.html)
+  * [x] [Regular Expression Matching: the Virtual Machine Approach](https://swtch.com/~rsc/regexp/regexp2.html)
 * [ ] [후속문(Continuation) : 제1부. 개념과 call/cc](https://guruma.github.io/posts/2018-11-18-Continuation-Concept/)
 
 ## 참고 영상

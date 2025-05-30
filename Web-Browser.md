@@ -75,3 +75,4 @@
 * Nova
   * a JavaScript and WebAssembly engine written in Rust
   * https://github.com/trynova/nova
+* [awesome-browser](https://github.com/ZeroX-DG/awesome-browser?tab=readme-ov-file)

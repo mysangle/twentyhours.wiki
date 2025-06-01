@@ -27,6 +27,7 @@
 * [Google Docs 같은 실시간 협업 에디터를 만드는 방법](https://hackerwins.github.io/2019-04-16/co-editor)
 * [Beelay - A new sync protocol for Automerge](https://github.com/automerge/beelay/blob/main/docs/protocol.md)
 * [An Interactive Intro to CRDTs](https://jakelazaroff.com/words/an-interactive-intro-to-crdts/)
+* [An introduction to state-based CRDTs](https://www.bartoszsypytkowski.com/the-state-of-a-state-based-crdts/)
 
 ## 참고할 오픈 소스
 

@@ -2,6 +2,7 @@
 
 ### 1. CRDT가 무었인지 살펴본다.
 
+* [An introduction to state-based CRDTs](https://www.bartoszsypytkowski.com/the-state-of-a-state-based-crdts/)
 * [How CRDTs make multiplayer text editing part of Zed's DNA](https://zed.dev/blog/crdts)
 * [cola](https://github.com/nomad/cola)를 구현한 개발자가 적은 블로그 글을 살펴본다.
   * 앞부분에 기본적인 CRDT에 대한 설명이 있고, 뒷 부분에 cola의 구현에 대한 내용이 있다.
@@ -27,7 +28,6 @@
 * [Google Docs 같은 실시간 협업 에디터를 만드는 방법](https://hackerwins.github.io/2019-04-16/co-editor)
 * [Beelay - A new sync protocol for Automerge](https://github.com/automerge/beelay/blob/main/docs/protocol.md)
 * [An Interactive Intro to CRDTs](https://jakelazaroff.com/words/an-interactive-intro-to-crdts/)
-* [An introduction to state-based CRDTs](https://www.bartoszsypytkowski.com/the-state-of-a-state-based-crdts/)
 
 ## 참고할 오픈 소스
 

@@ -51,7 +51,9 @@
   * [header size][column의 serial type을 순서대로 표시][column의 내용]
   * header size: column의 내용 앞까지의 size
   * text의 serial type: 13 + size * 2
-  * int의 serial type: 값이 0과 1인 경우는 serial type을 넣어주지 않는다.
+  * int의 serial type: 값이 0과 1인 경우는 column의 내용을 넣어주지 않는다.
+    * 값이 0인 경우: serial type은 8이 된다.
+    * 값이 1인 경우: serial type은 9가 된다.
 * page 2에 users 테이블의 root page 생성
 * page 3에 users 테이블의 index인 sqlite_autoindex_users_1의 root page 생성
 

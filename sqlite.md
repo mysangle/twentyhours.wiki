@@ -28,8 +28,9 @@
 | table | users                    | users    |        2 | CREATE TABLE users (id INT PRIMARY KEY, username TEXT) |
 | index | sqlite_autoindex_users_1 | users    |        3 |                                                        |
 
-* page 1의 header 뒤에 users 테이블, users 테이블의 인덱스인 sqlite_autoindex_users_1를 가리키는 cell pointer 생성
-
+* page 1의 header 뒤에 cell pointer 생성
+  * 첫번째 cell pointer: rowid 1의 내용을 가리킨다.
+  * 두번째 cell pointer: rowid 2의 내용을 가리킨다.
 
 |  | Description  | Value                 |
 |--|--------------|-----------------------|

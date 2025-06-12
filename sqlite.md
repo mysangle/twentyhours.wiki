@@ -79,6 +79,10 @@
 |  | Description  | Value                 |
 |--|--------------|-----------------------|
 | 1| Payload Size | 3                     |
-| 3| Payload      | <3 bytes of payload> |
+| 3| Payload      | <3 bytes of payload>  |
+
+* id가 1인 row를 찾는 과정(select * where id = 1)
+  1. sqlite_autoindex_users_1에서 id가 1인 cell을 찾는다 => 값이 1
+  2. users 테이블에서 rowid가 1인 row를 찾는다.
 
 ## 

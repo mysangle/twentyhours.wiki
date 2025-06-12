@@ -27,7 +27,7 @@
 | table | users                    | users    |        2 | CREATE TABLE users (id INT PRIMARY KEY, username TEXT) |
 | index | sqlite_autoindex_users_1 | users    |        3 |                                                        |
 
-* page 1의 header 뒤에 users 테이블, users 테이블의 인덱스를 가리키는 cell 생성
+* page 1의 header 뒤에 users 테이블, users 테이블의 인덱스인 sqlite_autoindex_users_1를 가리키는 cell 생성
 
 
 |  | Description  | Value                 |
@@ -43,7 +43,7 @@
 |41| Payload      | <41 bytes of payload> |
 
 * page 2에 users 테이블의 root page 생성
-* page 3에 users 테이블의 index의 root page 생성
+* page 3에 users 테이블의 index인 sqlite_autoindex_users_1의 root page 생성
 
 ## INSERT INTO users VALUES (1, 'alice');
 

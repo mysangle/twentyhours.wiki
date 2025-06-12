@@ -59,4 +59,15 @@
 
 ## INSERT INTO users VALUES (1, 'alice');
 
+* page header 뒤에 cell pointer 1 추가
+* page의 제일 뒤에 rowid 1 추가
+* rowid 1의 내용
+  * 08 01 03 09 17 61 6c 69 63 65
+  * Pageload Size: 08
+  * Rowid: 01
+  * Payload
+    * 09: int이고 값이 1임을 의미
+    * 17: text이고 크기가 5임을 의미(0x17 == 13 + 5 * 2)
+    * 61 6c 69 63 65: 'alice'의 ascii 값
+
 ## 

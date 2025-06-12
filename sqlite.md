@@ -29,6 +29,7 @@
 | index | sqlite_autoindex_users_1 | users    |        3 |                                                        |
 
 * page 1의 header 뒤에 cell pointer 생성
+  * [database header][page header][cell pointer 1][cell pointer 2]......[rowid 2][rowid 1]
   * 첫번째 cell pointer: rowid 1의 내용을 가리킨다.
   * rowid 1의 내용은 page의 제일 끝에 저장(Page Offset: 4018)
   * 두번째 cell pointer: rowid 2의 내용을 가리킨다.

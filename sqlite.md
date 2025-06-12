@@ -74,6 +74,7 @@
   * page header 뒤에 cell pointer 1 추가
   * page의 제일 뒤에 Index Leaf Cell 추가
     * [03 03 09 09]
+    * id가 1이고 rowid가 1인 cell을 저장하고 있음을 의미한다.
 
 |  | Description  | Value                 |
 |--|--------------|-----------------------|

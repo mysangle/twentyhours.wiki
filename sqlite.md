@@ -47,6 +47,11 @@
 | 1| Rowid        | 2                     |
 |41| Payload      | <41 bytes of payload> |
 
+* pageload의 구조
+  * [header size][column의 serial type을 순서대로 표시][column의 내용]
+  * header size: column의 내용 앞까지의 size
+  * text의 serial type: 13 + size * 2
+  * int의 serial type: 값이 0과 1인 경우는 serial type을 넣어주지 않는다.
 * page 2에 users 테이블의 root page 생성
 * page 3에 users 테이블의 index인 sqlite_autoindex_users_1의 root page 생성
 

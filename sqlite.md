@@ -9,6 +9,7 @@
   * 100 byte 크기의 database header 생성
   * page 1의 경우에만 앞에 database header를 가지고 있음
   * database header 뒤에 page header 저장
+    * 모든 page는 아래와 같은 구조의 header를 갖는다.
 
 |  |Description        |Value     |
 |--|-------------------|----------|

@@ -93,7 +93,7 @@
   * page header의 내용
     * cell pointer를 통한 Table Interior Cell의 내용을 통해 어떤 page를 찾아야 하는지 판단한다.
     * 가장 오른쪽 page의 내용은 page header에 저장되어 있다.
-      * 예: rowid가 58보다 작으면 page 4로 가고, 58보다 같거나 크면 page 5로 간다.
+      * 예: rowid가 58보다 같거나 작으면 page 4로 가고, 58보다 크면 page 5로 간다.
   * 현재 1개만 있는 Table Interior Cell의 내용은 다음과 같다.
     * For rowid < 58 goes to page 4
     * [00 00 00 04 3a]
@@ -115,4 +115,7 @@
 |--|-----------------------|--------------|
 | 4|Page Number            |4             |
 | 1|Rowid                  |58            |
+
+* page 4에는 rowid 1부터 58까지의 row가 들어간다.
+* page 5에는 rowid가 58보다 큰 row가 들어간다.
 

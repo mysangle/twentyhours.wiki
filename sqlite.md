@@ -85,4 +85,34 @@
   1. sqlite_autoindex_users_1에서 id가 1인 cell을 찾는다 => 값이 1
   2. users 테이블에서 rowid가 1인 row를 찾는다.
 
-## 
+## Page 2에 row가 다 차는 경우
+
+* page 2는 Table Interior가 되고, 기존에 page 2에 있는 내용이 page 4와 5에 나누어진다.
+* page 2의 내용
+  * [page header][cell pointer]...[Table Interior Cell]
+  * page header의 내용
+    * cell pointer를 통한 Table Interior Cell의 내용을 통해 어떤 page를 찾아야 하는지 판단한다.
+    * 가장 오른쪽 page의 내용은 page header에 저장되어 있다.
+      * 예: rowid가 58보다 작으면 page 4로 가고, 58보다 같거나 크면 page 5로 간다.
+  * 현재 1개만 있는 Table Interior Cell의 내용은 다음과 같다.
+    * For rowid < 58 goes to page 4
+    * [00 00 00 04 3a]
+
+* page 2의 page header
+
+|  |Description            |Value         |
+|--|-----------------------|--------------|
+| 1|Page Type              |Table Interior|
+| 2|First Free Block       |49423         |
+| 2|Cell Count             |1             |
+| 2|Cell Content Area      |4091          |
+| 1|Fragment Free Bytes    |109           |
+| 4|Right Child Page Number|5             |
+
+* page 2의 Table Interior Cell의 내용
+
+|  |Description            |Value         |
+|--|-----------------------|--------------|
+| 4|Page Number            |4             |
+| 1|Rowid                  |58            |
+

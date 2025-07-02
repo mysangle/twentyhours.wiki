@@ -59,7 +59,7 @@
 - [x] [밑바닥부터 시작하는 딥러닝](https://www.yes24.com/Product/Goods/34970929)
 - [x] [밑바닥부터 시작하는 딥러닝 2](https://www.yes24.com/Product/Goods/72173703)
 - [ ] [Machine Learning Q and AI](https://sebastianraschka.com/books/ml-q-and-ai/)
-- [ ] Build a Large Language Model (From Scratch)
+- [ ] [Build a Large Language Model (From Scratch)](https://sebastianraschka.com/books/)
 
 ### 읽을 책
 

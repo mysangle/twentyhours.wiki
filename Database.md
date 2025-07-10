@@ -53,6 +53,8 @@
 * [ ] [Citus: Distributed PostgreSQL for Data-Intensive Applications](https://dl.acm.org/doi/pdf/10.1145/3448016.3457551)(pdf)
 * [ ] [Calvin: Fast Distributed Transactions for Partitioned Database Systems](https://cs.yale.edu/homes/thomson/publications/calvin-sigmod12.pdf)(pdf)
 * [x] [SQLite: Past, Present, and Future](https://news.hada.io/topic?id=7327)(pdf)
+* [x] [High-Performance Concurrency Control
+Mechanisms for Main-Memory Databases](https://www.google.com/url?sa=t&source=web&rct=j&opi=89978449&url=https://www.cs.cmu.edu/~15721-f24/papers/Hekaton.pdf&ved=2ahUKEwiY5ve2krGOAxXEcPUHHeblOYsQFnoECBsQAQ&usg=AOvVaw3H6_crPCeGEaRzUlY3FD4K)
 * [x] [30 years of PostgreSQL buffer manager locking design evolution](https://medium.com/@dichenldc/30-years-of-postgresql-buffer-manager-locking-design-evolution-e6e861d7072f)
 * [ ] [Plan Representation: #1 Lesson Learned from Building an Optimizer](https://www.skyzh.dev/blog/2025-02-06-optimizer-lesson-01/)
 * [x] [Faster interpreters in Go: Catching up with C++](https://planetscale.com/blog/faster-interpreters-in-go-catching-up-with-cpp)

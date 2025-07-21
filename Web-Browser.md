@@ -52,6 +52,7 @@
 * [x] [후속문(Continuation) : 제1부. 개념과 call/cc](https://guruma.github.io/posts/2018-11-18-Continuation-Concept/)
 * [ ] [Arena allocator tips and tricks](https://nullprogram.com/blog/2023/09/27/)
 * [ ] [프로그래밍 언어에 대한 내 생각을 바꾼 글들](https://news.hada.io/topic?id=20913)
+* [ ] [Coroutines codegen](https://github.com/JetBrains/kotlin/blob/f91688d1a338d54649bfde1fe1e71b8a5108e91b/compiler/backend/src/org/jetbrains/kotlin/codegen/coroutines/coroutines-codegen.md)
 
 ## 참고 영상
 

@@ -55,7 +55,7 @@
 * [x] [SQLite: Past, Present, and Future](https://news.hada.io/topic?id=7327)(pdf)
 * [x] [High-Performance Concurrency Control
 Mechanisms for Main-Memory Databases](https://www.cs.cmu.edu/~15721-f24/papers/Hekaton.pdf)(pdf)
-* [ ] [A Log-Structured Hash Table for Fast Key/Value Data](https://riak.com/assets/bitcask-intro.pdf)
+* [ ] [A Log-Structured Hash Table for Fast Key/Value Data](https://riak.com/assets/bitcask-intro.pdf)(pdf)
 * [x] [30 years of PostgreSQL buffer manager locking design evolution](https://medium.com/@dichenldc/30-years-of-postgresql-buffer-manager-locking-design-evolution-e6e861d7072f)
 * [ ] [Plan Representation: #1 Lesson Learned from Building an Optimizer](https://www.skyzh.dev/blog/2025-02-06-optimizer-lesson-01/)
 * [x] [Faster interpreters in Go: Catching up with C++](https://planetscale.com/blog/faster-interpreters-in-go-catching-up-with-cpp)

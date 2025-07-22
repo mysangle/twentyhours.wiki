@@ -53,6 +53,7 @@
 * [ ] [Arena allocator tips and tricks](https://nullprogram.com/blog/2023/09/27/)
 * [ ] [프로그래밍 언어에 대한 내 생각을 바꾼 글들](https://news.hada.io/topic?id=20913)
 * [ ] [Coroutines codegen](https://github.com/JetBrains/kotlin/blob/master/compiler/backend/src/org/jetbrains/kotlin/codegen/coroutines/coroutines-codegen.md)
+* [ ] [코루틴 공식 가이드 읽고 분석하기](https://myungpyo.medium.com/reading-coroutine-official-guide-thoroughly-part-0-20176d431e9d)
 
 ## 참고 영상
 

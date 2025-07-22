@@ -20,6 +20,7 @@
 * [Peritext: A CRDT for Collaborative Rich Text Editing](https://dl.acm.org/doi/10.1145/3555644)
   * [Peritext: A CRDT for Rich-Text Collaboration](https://www.inkandswitch.com/peritext/)
 * [Collaborative Text Editing with Eg-walker: Better, Faster, Smaller](https://arxiv.org/abs/2409.14252)
+  * [Collaborative Text Editing with Eg-Walker](https://www.youtube.com/watch?v=rjbEG7COj7o&t=771s)
 * [The Art of the Fugue: Minimizing Interleaving in Collaborative Text Editing](https://arxiv.org/abs/2305.00583)
 
 ## 참고할 글

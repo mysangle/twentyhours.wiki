@@ -9,13 +9,17 @@
 * [Matthew Weidner](https://mattweidner.com/)의 시리즈 글을 읽어본다.(총 4부분으로 되어 있다.)
   * [CRDT Survey](https://mattweidner.com/2023/09/26/crdt-survey-1.html)
 
-### 2. CRDT를 구현한 [Loro](https://github.com/loro-dev/loro)가 어떤 기능을 가지고 있는지 살펴본다.
+### 2. Joseph Gentle의 CRDT 간단하게 구현해보는 유투브를 살펴본다.
+
+* [Text CRDTs from scratch, in code!](https://www.youtube.com/watch?v=_lQ2Q4Kzi1I&t=4s)
+
+### 3. CRDT를 구현한 [Loro](https://github.com/loro-dev/loro)가 어떤 기능을 가지고 있는지 살펴본다.
 
 * https://loro.dev/docs
 * 애플리케이션과 Loro를 어떻게 연동하는지도 살펴보면 좋다.
   * https://github.com/loro-dev/loro-prosemirror
 
-### 3. CRDT 구현에 관련된 논문을 살펴본다.
+### 4. CRDT 구현에 관련된 논문을 살펴본다.
 
 * [Peritext: A CRDT for Collaborative Rich Text Editing](https://dl.acm.org/doi/10.1145/3555644)
   * [Peritext: A CRDT for Rich-Text Collaboration](https://www.inkandswitch.com/peritext/)

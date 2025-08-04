@@ -33,6 +33,7 @@
 * [An Interactive Intro to CRDTs](https://jakelazaroff.com/words/an-interactive-intro-to-crdts/)
 * [How CRDTs make multiplayer text editing part of Zed's DNA](https://zed.dev/blog/crdts)
 * [Beelay - A new sync protocol for Automerge](https://github.com/automerge/beelay/blob/main/docs/protocol.md)
+* [x] [5000x faster CRDTs: An Adventure in Optimization](https://josephg.com/blog/crdts-go-brrr/)
 
 ## 참고할 오픈 소스
 

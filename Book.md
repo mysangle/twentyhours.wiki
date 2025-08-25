@@ -33,6 +33,7 @@
 - [ ] [Ray Tracing: The Next Week](https://raytracing.github.io/books/RayTracingTheNextWeek.html)
 - [ ] [Ray Tracing: The Rest Of Your Life](https://raytracing.github.io/books/RayTracingTheRestOfYourLife.html)
 - [ ] [Physically Based Rendering](https://www.pbr-book.org/)
+- [ ] [UI 시스템 블랙북](https://product.kyobobook.co.kr/detail/S000211780665)
 
 ### Rust
 

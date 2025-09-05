@@ -19,7 +19,7 @@
 | 2|Cell Content Area  |4096      |
 | 1|Fragment Free Bytes|0         |
 
-## CREATE TABLE users (id INT PRIMARY KEY, username TEXT);
+## CREATE TABLE users (id INTEGER PRIMARY KEY, username TEXT);
 
 * sqlite_schema 테이블에 다음의 내용이 추가됨
 

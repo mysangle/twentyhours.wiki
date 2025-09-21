@@ -35,6 +35,7 @@
 
 * [x] [Rendering NG](https://developer.chrome.com/docs/chromium/renderingng)
 * [x] [렌더링 성능 개선(1) — 렌더링 과정 이해하기](https://so-so.dev/web/browser-rendering-process/)
+* [ ] [V8과 WebAssembly: 현대 자바스크립트 엔진의 구조와 성능 최적화](https://www.zigae.com/chrome-gc/)
 * [ ] [Internals of Nova Part 1 - Sugar, spice, and everything nice...](https://trynova.dev/blog/internals-of-nova-part-1)
 * [ ] [Better typography with text-wrap pretty](https://webkit.org/blog/16547/better-typography-with-text-wrap-pretty/)
   * https://news.hada.io/topic?id=20237

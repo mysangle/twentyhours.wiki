@@ -2,6 +2,11 @@
 
 * [책](https://github.com/mysangle/twentyhours/wiki/Book)
 
+# Main
+
+* [Turso](https://github.com/mysangle/twentyhours/wiki/turso)
+* [Nova](https://github.com/mysangle/twentyhours/wiki/nova)
+
 # Study
 
 * [Browser](https://github.com/mysangle/twentyhours/wiki/Web-Browser)

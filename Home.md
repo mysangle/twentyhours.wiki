@@ -4,7 +4,7 @@
 
 # Main
 
-* [Turso](https://github.com/mysangle/twentyhours/wiki/turso)
+* [Turso](https://github.com/mysangle/twentyhours/wiki/sqlite)
 * [Nova](https://github.com/mysangle/twentyhours/wiki/nova)
 
 # Study

@@ -18,6 +18,7 @@
 * [ ] [The Garbage Collection Handbook](https://gchandbook.org/)(book)
 * [ ] [A Unified Theory of Garbage Collection](https://courses.cs.washington.edu/courses/cse590p/05au/p50-bacon.pdf)(pdf)
 * [ ] [Biased reference counting: minimizing atomic operations in garbage collection](https://dl.acm.org/doi/10.1145/3243176.3243195)(pdf)
+* [ ] [Garbage Collection for Rust: The Finalizer Frontier](https://soft-dev.org/pubs/html/hughes_tratt__garbage_collection_for_rust_the_finalizer_frontier/)
 * [ ] [Designing a GC in Rust](https://manishearth.github.io/blog/2015/09/01/designing-a-gc-in-rust/)
 * [ ] [GC and Rust Part 0: Garbage Collection Background](https://blog.pnkfx.org/blog/2015/10/27/gc-and-rust-part-0-how-does-gc-work/)
 * [ ] [A Tour of Safe Tracing GC Designs in Rust](https://manishearth.github.io/blog/2021/04/05/a-tour-of-safe-tracing-gc-designs-in-rust/)

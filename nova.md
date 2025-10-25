@@ -1,6 +1,6 @@
 # [Nova](https://github.com/trynova/nova)
 
-# Crafting Interpreters
+# [Crafting Interpreters](https://craftinginterpreters.com/)
 
 * 실행을 위한 바이트 코드를 순서대로 메모리에 저장한다. 
 * 상수를 위해 별도의 constant pool을 둔다.

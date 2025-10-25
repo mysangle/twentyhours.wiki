@@ -12,3 +12,5 @@
   * 바이트 코드와 같은 위치에 line number를 저장
   * 에러가 나거나 디버그용으로 사용
 * VM은 바이트 코드를 순서대로 하나하나씩 실행한다.
+  * switch 문의 개선: [Faster interpreters in Go: Catching up with C++](https://planetscale.com/blog/faster-interpreters-in-go-catching-up-with-cpp)
+

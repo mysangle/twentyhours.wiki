@@ -13,4 +13,6 @@
   * 에러가 나거나 디버그용으로 사용
 * VM은 바이트 코드를 순서대로 하나하나씩 실행한다.
   * switch 문의 개선: [Faster interpreters in Go: Catching up with C++](https://planetscale.com/blog/faster-interpreters-in-go-catching-up-with-cpp)
-
+* stack 기반으로 바이트코드 해석
+  * 예를 들어 3 + 2 가 있으면 3을 스택에 넣고, 다음에 2를 스택에 넣고, 다음에 +를 계산하기 위해 스택에서 값 2개를 pop 한 후에 +를 한 후 결과를 다시 스택에 넣는다.
+  * 바이트코드는 [OP_CONSTANT(3), OP_CONSTANT(2), OP_ADD(+)]의 순서로 실행된다.

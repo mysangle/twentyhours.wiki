@@ -63,7 +63,7 @@ Mechanisms for Main-Memory Databases](https://www.cs.cmu.edu/~15721-f24/papers/H
 * [x] [Decomposing Transactional Systems](https://transactional.blog/blog/2025-decomposing-transactional-systems)
 * [ ] [Virtual Tables in SQLite with Go](https://misfra.me/2025/virtual-tables-in-sqlite-with-go/)
 * [ ] [What Really Happens When You Drop a Column in Postgres](https://www.thenile.dev/blog/drop-column)
-
+* [ ] [B+Tree index structures in InnoDB](https://blog.jcole.us/2013/01/10/btree-index-structures-in-innodb/)
 
 ## 참고
 

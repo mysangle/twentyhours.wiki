@@ -21,4 +21,8 @@
   * peek, peekNext는 no consume 함수이다.
   * match는 매치가 될 때만 consume한다.
   * 예약어를 위해 trie를 사용한다.
+    * 키워드에 따라 어떤 키워드는 첫 character를 보고, 나머지를 한번에 비교하기도 하고,
+    * 어떤 키워드는 첫 character를 보고, 두번째 character를 보고, 그리고 나머지를 한번에 비교하기도 한다.
+    * 첫번째 또는 두번째 character를 보는 것만으로 빠르게 예약어인지 아닌지를 찾을 수 있다.
+
 

@@ -24,5 +24,8 @@
     * 키워드에 따라 어떤 키워드는 첫 character를 보고, 나머지를 한번에 비교하기도 하고,
     * 어떤 키워드는 첫 character를 보고, 두번째 character를 보고, 그리고 나머지를 한번에 비교하기도 한다.
     * 첫번째 또는 두번째 character를 보는 것만으로 빠르게 예약어인지 아닌지를 찾을 수 있다.
-
+* panic mode
+  * 파싱중에 에러 발생하면 panicMode를 true로 설정
+  * panicMode가 true이면 에러를 화면에 프린트 하지 않는다.
+  * synchronization point(statement boundaries)에 이르면 panic mode를 false로 설정한다.
 

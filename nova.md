@@ -16,3 +16,9 @@
 * stack 기반으로 바이트코드 해석
   * 예를 들어 3 + 2 가 있으면 3을 스택에 넣고, 다음에 2를 스택에 넣고, 다음에 +를 계산하기 위해 스택에서 값 2개를 pop 한 후에 +를 한 후 결과를 다시 스택에 넣는다.
   * 바이트코드는 [OP_CONSTANT(3), OP_CONSTANT(2), OP_ADD(+)]의 순서로 실행된다.
+* scanner
+  * 참고할 함수: advance, match, peek, peekNext
+  * peek, peekNext는 no consume 함수이다.
+  * match는 매치가 될 때만 consume한다.
+  * 예약어를 위해 trie를 사용한다.
+

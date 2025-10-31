@@ -31,6 +31,7 @@
 * [ ] [Land ahoy: leaving the Sea of Nodes](https://v8.dev/blog/leaving-the-sea-of-nodes)
 * [ ] [Guide to Nova's garbage collector](https://trynova.dev/blog/guide-to-nova-gc)
 * [x] [a simple semi-space collector](https://wingolog.org/archives/2022/12/10/a-simple-semi-space-collector)
+* [ ] [A Guide to the Go Garbage Collector](https://go.dev/doc/gc-guide)
 
 ## 참고할 만한 글
 

@@ -40,3 +40,6 @@
 * Obj는 object list를 연결하기 위한 next 포인터를 포함하고 있다.
   * 가비지 콜렉터는 이 object list의 head로부터 출발하여 끝까지 순회해서 어떤 메모리가 접근 가능한지를 알 수 있다.
   * vm에 이 object list의 head를 포함하여 가비지 콜렉터가 root로 사용할 수 있도록 한다.
+* ObjString은 string의 hash를 내부에 저장하고 있는다.
+  * 스트링을 생성할 때마다 해시 테이블에 스트링을 저장
+  * 중복된 스트링을 만나면 새로 메모리를 할당하지 않고 해시 테이블에 있는 스트링을 사용한다.(String Interning)

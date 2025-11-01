@@ -28,4 +28,7 @@
   * 파싱중에 에러 발생하면 panicMode를 true로 설정
   * panicMode가 true이면 에러를 화면에 프린트 하지 않는다.
   * synchronization point(statement boundaries)에 이르면 panic mode를 false로 설정한다.
+* Value
+  * 값의 타입을 설명하는 ValueType과 실제 값으로 이루어져 있다.
+  * 실제 값은 타입에 따라 크기가 다르므로 union으로 구성한다.
 

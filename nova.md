@@ -37,3 +37,5 @@
     * 예: Obj의 타입을 보고 String이면 ObjString으로 변환
 * OP_FALSE, OP_TRUE, OP_NIL이 별도로 있는 이유
   * 특정 값에 대한 전용 연산을 두면 더 빠르게 동작할 수 있다.
+* Obj는 object list를 연결하기 위한 next 포인터를 포함하고 있다.
+  * 가비지 콜렉터는 이 object list의 head로부터 출발하여 끝까지 순회해서 어떤 메모리가 접근 가능한지를 알 수 있다.

@@ -32,7 +32,7 @@
   * 값의 타입을 설명하는 ValueType과 실제 값으로 이루어져 있다.
   * 실제 값은 타입에 따라 크기가 다르므로 union으로 구성한다.
   * string, instance, function 같은 값들은 union 안에 직접 들어가지 않고 힙 메모리에 대한 포인터(Obj)로 구성한다.
-    * Obj는 타입만 포함하고 있다.
+    * Obj는 타입을 포함하고 있다.
     * String의 경우는 ObjString이 되고, 이의 앞부분이 Obj이다.
     * 예: Obj의 타입을 보고 String이면 ObjString으로 변환
 * OP_FALSE, OP_TRUE, OP_NIL이 별도로 있는 이유

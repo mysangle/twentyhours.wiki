@@ -46,6 +46,14 @@
 * Global Variables
   * 전역변수를 저장하는 테이블
   * OP_DEFINE_GLOBAL
-    * 전역 변수 이름은 파라메터로 constant table의 index를 가지고 있는다.
+    * 전역 변수 이름: 파라메터로 constant table의 index
     * 전역 변수의 값은 스택에 저장되어 있다.
     * 이 두개를 가지고 변수의 이름과 값을 전역 변수를 저장하는 테이블에 넣는다.
+  * OP_GET_GLOBAL
+    * 전역 변수 이름: 파라메터로 constant table의 index
+    * 이름으로부터 테이블에서 값을 가져와서 스택에 넣는다.
+  * OP_SET_GLOBAL
+    * 변수 뒤에 = 이 있는 경우는 OP_GET_GLOBAL이 아닌 값을 할당하는 것으로 처리한다.
+    * 전역 변수 이름: 파라메터로 constant table의 index
+    * 전역 변수의 값: 스택에 저장
+    * 상수 인덱스로부터 이름을, 스택에서 값을 가져와서 테이블에 저장한다.

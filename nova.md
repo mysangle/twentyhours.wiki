@@ -57,3 +57,10 @@
     * 전역 변수 이름: 파라메터로 constant table의 index
     * 전역 변수의 값: 스택에 저장
     * 상수 인덱스로부터 이름을, 스택에서 값을 가져와서 테이블에 저장한다.
+* Local Variables
+  * 로컬 변수는 전역 변수처럼 이름으로 참조되지 않고, stack의 index로 참조된다.
+  * stack의 index 위치에 값이 저장되어 있다.
+  * 현재 Compiler의 locals 에 변수 이름 저장
+  * 로컬 변수는 스택에 있으므로 block을 나갈 때 block scope의 변수들을 스택에서 제거(pop)해줘야 한다.
+  * OP_GET_LOCAL: 변수가 저장되어 있는 스택의 index를 param으로 갖는다.
+  * OP_SET_LOCAL: 스택의 top에서 값을 가져와서 stack의 index 위치에 저장한다.
